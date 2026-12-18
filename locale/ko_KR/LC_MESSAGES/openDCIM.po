@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openDCIM\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 17:00-0600\n"
+"POT-Creation-Date: 2026-12-18 17:29-0600\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -5424,14 +5424,14 @@ msgstr "Return to Row"
 #: api/v1/postRoutes.php:685 api/v1/postRoutes.php:729
 #: api/v1/postRoutes.php:775 api/v1/postRoutes.php:808
 #: api/v1/postRoutes.php:841 api/v1/postRoutes.php:874
-#: api/v1/postRoutes.php:906 api/v1/postRoutes.php:938 api/v1/putRoutes.php:95
-#: api/v1/putRoutes.php:145 api/v1/putRoutes.php:196 api/v1/putRoutes.php:236
-#: api/v1/putRoutes.php:316 api/v1/putRoutes.php:364 api/v1/putRoutes.php:460
-#: api/v1/putRoutes.php:515 api/v1/putRoutes.php:564 api/v1/putRoutes.php:610
-#: api/v1/putRoutes.php:654 api/v1/putRoutes.php:697 api/v1/putRoutes.php:731
-#: api/v1/putRoutes.php:777 api/v1/putRoutes.php:818 api/v1/putRoutes.php:849
-#: api/v1/putRoutes.php:880 api/v1/putRoutes.php:911 api/v1/putRoutes.php:942
-#: api/v1/putRoutes.php:973
+#: api/v1/postRoutes.php:906 api/v1/postRoutes.php:938 api/v1/putRoutes.php:42
+#: api/v1/putRoutes.php:67 api/v1/putRoutes.php:107 api/v1/putRoutes.php:157
+#: api/v1/putRoutes.php:208 api/v1/putRoutes.php:248 api/v1/putRoutes.php:328
+#: api/v1/putRoutes.php:376 api/v1/putRoutes.php:472 api/v1/putRoutes.php:527
+#: api/v1/putRoutes.php:576 api/v1/putRoutes.php:622 api/v1/putRoutes.php:666
+#: api/v1/putRoutes.php:709 api/v1/putRoutes.php:743 api/v1/putRoutes.php:789
+#: api/v1/putRoutes.php:830 api/v1/putRoutes.php:861 api/v1/putRoutes.php:892
+#: api/v1/putRoutes.php:923 api/v1/putRoutes.php:954 api/v1/putRoutes.php:985
 msgid "Access Denied"
 msgstr "Access Denied"
 
@@ -5515,7 +5515,7 @@ msgstr "Device creation failed"
 msgid "Unknown error"
 msgstr "Unknown error"
 
-#: api/v1/getRoutes.php:308 api/v1/putRoutes.php:311 api/v1/putRoutes.php:359
+#: api/v1/getRoutes.php:308 api/v1/putRoutes.php:323 api/v1/putRoutes.php:371
 msgid "Cabinet not found"
 msgstr "Cabinet not found"
 
@@ -5632,7 +5632,7 @@ msgstr "Template slot not found with id: "
 msgid "Template slot update failed"
 msgstr "Template slot update failed"
 
-#: api/v1/postRoutes.php:540 api/v1/putRoutes.php:475
+#: api/v1/postRoutes.php:540 api/v1/putRoutes.php:487
 msgid "Error creating new status."
 msgstr "Error creating new status."
 
@@ -5689,35 +5689,35 @@ msgstr "Port update failed"
 msgid "Voltage update failed"
 msgstr "Port update failed"
 
-#: api/v1/putRoutes.php:47 api/v1/putRoutes.php:61
+#: api/v1/putRoutes.php:52 api/v1/putRoutes.php:72
 msgid "Audit record added successfully."
 msgstr "Audit record added successfully."
 
-#: api/v1/putRoutes.php:51
+#: api/v1/putRoutes.php:57
 msgid "Specified CabinetID not found."
 msgstr "Specified CabinetID not found."
 
-#: api/v1/putRoutes.php:65
+#: api/v1/putRoutes.php:77
 msgid "Specified DeviceID not found."
 msgstr "Specified DeviceID not found."
 
-#: api/v1/putRoutes.php:71
+#: api/v1/putRoutes.php:83
 msgid "Invalid input parameters."
 msgstr "Invalid input parameters."
 
-#: api/v1/putRoutes.php:104
+#: api/v1/putRoutes.php:116
 msgid "UserID already in database.  Use the update API to modify record."
 msgstr "UserID already in database.  Use the update API to modify record."
 
-#: api/v1/putRoutes.php:118
+#: api/v1/putRoutes.php:130
 msgid "Unable to create People resource with the given parameters."
 msgstr "Unable to create People resource with the given parameters."
 
-#: api/v1/putRoutes.php:122
+#: api/v1/putRoutes.php:134
 msgid "People resource created successfully."
 msgstr "People resource created successfully."
 
-#: api/v1/putRoutes.php:162
+#: api/v1/putRoutes.php:174
 msgid ""
 "Minimum required fields are not set:  DataCenterID, Location, and "
 "CabinetHeight"
@@ -5725,97 +5725,97 @@ msgstr ""
 "Minimum required fields are not set:  DataCenterID, Location, and "
 "CabinetHeight"
 
-#: api/v1/putRoutes.php:168
+#: api/v1/putRoutes.php:180
 msgid "Error creating cabinet."
 msgstr "Error creating cabinet."
 
-#: api/v1/putRoutes.php:172
+#: api/v1/putRoutes.php:184
 msgid "New cabinet created successfully."
 msgstr "New cabinet created successfully."
 
-#: api/v1/putRoutes.php:210
+#: api/v1/putRoutes.php:222
 msgid "Error creating new color."
 msgstr "Error creating new color."
 
-#: api/v1/putRoutes.php:214
+#: api/v1/putRoutes.php:226
 msgid "New color created successfully."
 msgstr "New color created successfully."
 
-#: api/v1/putRoutes.php:251
+#: api/v1/putRoutes.php:263
 msgid "Error creating new department."
 msgstr "Error creating new department."
 
-#: api/v1/putRoutes.php:255
+#: api/v1/putRoutes.php:267
 msgid "New department created successfully."
 msgstr "New department created successfully."
 
-#: api/v1/putRoutes.php:321 api/v1/putRoutes.php:369
+#: api/v1/putRoutes.php:333 api/v1/putRoutes.php:381
 msgid "Device creation failed"
 msgstr "Device creation failed"
 
-#: api/v1/putRoutes.php:428
+#: api/v1/putRoutes.php:440
 msgid "Port update failed"
 msgstr "Port update failed"
 
-#: api/v1/putRoutes.php:479
+#: api/v1/putRoutes.php:491
 #, fuzzy
 msgid "New status created successfully."
 msgstr "모든 레코드가 성공적으로 가져 왔습니다."
 
-#: api/v1/putRoutes.php:520
+#: api/v1/putRoutes.php:532
 msgid "Device template creation failed"
 msgstr "Device template creation failed"
 
-#: api/v1/putRoutes.php:569 api/v1/putRoutes.php:615
+#: api/v1/putRoutes.php:581 api/v1/putRoutes.php:627
 msgid "Device template port creation failed"
 msgstr "Device template port creation failed"
 
-#: api/v1/putRoutes.php:659
+#: api/v1/putRoutes.php:671
 msgid "Device template slot creation failed"
 msgstr "Device template slot creation failed"
 
-#: api/v1/putRoutes.php:700
+#: api/v1/putRoutes.php:712
 msgid "Manufacturer not created: "
 msgstr "Manufacturer not created: "
 
-#: api/v1/putRoutes.php:737
+#: api/v1/putRoutes.php:749
 msgid "No Device found with DeviceID "
 msgstr "No Device found with DeviceID "
 
-#: api/v1/putRoutes.php:747
+#: api/v1/putRoutes.php:759
 msgid "VM creation failed"
 msgstr "VM creation failed"
 
-#: api/v1/putRoutes.php:787
+#: api/v1/putRoutes.php:799
 msgid "Powerpanel creation failed"
 msgstr "Powerpanel creation failed"
 
-#: api/v1/putRoutes.php:821
+#: api/v1/putRoutes.php:833
 #, fuzzy
 msgid "Connector creation failed"
 msgstr "Device creation failed"
 
-#: api/v1/putRoutes.php:852
+#: api/v1/putRoutes.php:864
 #, fuzzy
 msgid "Phase creation failed"
 msgstr "VM creation failed"
 
-#: api/v1/putRoutes.php:883
+#: api/v1/putRoutes.php:895
 #, fuzzy
 msgid "Voltage creation failed"
 msgstr "VM creation failed"
 
-#: api/v1/putRoutes.php:914
+#: api/v1/putRoutes.php:926
 #, fuzzy
 msgid "Media Connector creation failed"
 msgstr "Device creation failed"
 
-#: api/v1/putRoutes.php:945
+#: api/v1/putRoutes.php:957
 #, fuzzy
 msgid "Media Rate creation failed"
 msgstr "Device creation failed"
 
-#: api/v1/putRoutes.php:976
+#: api/v1/putRoutes.php:988
 #, fuzzy
 msgid "Media Protocol creation failed"
 msgstr "Device creation failed"
