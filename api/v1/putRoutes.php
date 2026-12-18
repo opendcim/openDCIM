@@ -36,15 +36,21 @@ $app->put( '/audit', function( Request $request, Response $response ) {
 		$cab = new Cabinet();
 		$cab->CabinetID = $attrList["CabinetID"];
 		if ( $cab->GetCabinet() ) {
-			$audit = new CabinetAudit();
-			$audit->CabinetID = $attrList["CabinetID"];
-			if ( isset( $attrList["Comments"] ) ) {
-				$audit->Comments = sanitize( $attrList["Comments"] );
+			if($cab->Rights!="Write"){
+				$r['error'] = true;
+				$r['errorcode'] = 401;
+				$r['message'] = __("Access Denied");
+			}else{
+				$audit = new CabinetAudit();
+				$audit->CabinetID = $attrList["CabinetID"];
+				if ( isset( $attrList["Comments"] ) ) {
+					$audit->Comments = sanitize( $attrList["Comments"] );
+				}
+				$audit->CertifyAudit();
+				$r['error'] = false;
+				$r['errorcode'] = 200;
+				$r['message'] = __("Audit record added successfully.");
 			}
-			$audit->CertifyAudit();
-			$r['error'] = false;
-			$r['errorcode'] = 200;
-			$r['message'] = __("Audit record added successfully.");
 		} else {
 			$r['error'] = true;
 			$r['errorcode'] = 404;
@@ -55,10 +61,16 @@ $app->put( '/audit', function( Request $request, Response $response ) {
 		$dev = new Device();
 		$dev->DeviceID = $attrList["DeviceID"];
 		if ( $dev->GetDevice() ) {
-			$dev->Audit();
-			$r['error'] = false;
-			$r['errorcode'] = 200;
-			$r['message'] = __("Audit record added successfully.");
+			if($dev->Rights!="Write"){
+				$r['error']=true;
+				$r['errorcode']=401;
+				$r['message']=__("Access Denied");
+			}else{
+				$dev->Audit();
+				$r['error'] = false;
+				$r['errorcode'] = 200;
+				$r['message'] = __("Audit record added successfully.");
+			}
 		} else {
 			$r['error'] = true;
 			$r['errorcode'] = 404;
