@@ -234,7 +234,7 @@ class PowerDistribution {
 			IPAddress=\"$this->IPAddress\", SNMPCommunity=\"$this->SNMPCommunity\", 
 			PanelID=$this->PanelID, BreakerSize=$this->BreakerSize, FirmwareVersion=\"$this->FirmwareVersion\", 
 			PanelPole=\"$this->PanelPole\", InputAmperage=$this->InputAmperage, 
-			FailSafe=$this->FailSafe, PanelID2=$this->PanelID2, PanelPole2=$this->PanelPole2
+			FailSafe=$this->FailSafe, PanelID2=$this->PanelID2, PanelPole2=\"$this->PanelPole2\"
 			WHERE PDUID=$this->PDUID;";
 
 		(class_exists('LogActions'))?LogActions::LogThis($this,$oldpdu):'';
