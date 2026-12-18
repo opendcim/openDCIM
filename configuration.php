@@ -6,7 +6,7 @@
 
 	$subheader=__("Data Center Configuration");
 	$timestamp=time();
-	$salt=md5('unique_salt' . $timestamp);
+	$salt=csrf_token();
 
 	if(!$person->SiteAdmin){
 		// No soup for you.
@@ -128,15 +128,18 @@
 		$path=($path)?$path:'.';
 		$here=@end(explode(DIRECTORY_SEPARATOR,getcwd()));
 
+		# If the value is a file, or a directory that doesn't exist, back up to the nearest
+		# directory that does. If nothing is left, fall back to the base directory.
+		while($path!='.' && !is_dir($path)){
+			$dirparts=explode("/",$path);
+			array_pop($dirparts);
+			$path=implode("/",$dirparts);
+			if($path==''){ $path='.'; }
+		}
+
 		$breadcrumb="<a href=\"?fl=\">$here</a>/";
 		$breadcrumbpath="";
 		if($path!='.'){
-			# Remove a file name from the end of a string if present
-			if(!is_dir($path)){
-				$dirparts=explode("/",$path);
-				array_pop($dirparts);
-				$path=implode("/",$dirparts);
-			}
 			foreach(explode("/",$path) as $i => $d) {
 				$breadcrumb.="<a href=\"?fl=$breadcrumbpath$d\">$d</a>/";
 				$breadcrumbpath.="$d/";

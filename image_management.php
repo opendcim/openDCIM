@@ -5,7 +5,7 @@
 	$subheader=__("OpenDCIM Image File Management");
 
 	$timestamp=time();
-	$salt=md5('unique_salt' . $timestamp);
+	$salt=csrf_token();
 
 	if(isset($_POST['dir'])){
 		$array=array();

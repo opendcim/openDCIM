@@ -115,7 +115,7 @@
 	window.APIKey="<?php print $config->ParameterArray["APIKey"]; ?>";
 	window.UserID="<?php print $config->ParameterArray["APIUserID"]; ?>";
 <?php echo '
-	var token="'.md5('unique_salt' . time()).'";
+	token="'.csrf_token().'";
 	var now="'.time().'";'
  ?>
 

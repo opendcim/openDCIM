@@ -5,7 +5,7 @@
 	$subheader=__("Data Center Device Templates");
 
 	$timestamp=time();
-	$salt=md5('unique_salt' . $timestamp);
+	$salt=csrf_token();
 
 	if((isset($_POST['getslots']) || isset($_POST['getports']) || isset($_POST['getpowerports'])) && isset($_POST['TemplateID'])){
 		$returndata=array();

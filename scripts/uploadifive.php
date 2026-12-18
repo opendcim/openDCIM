@@ -160,9 +160,8 @@ if(!($person->WriteAccess || $person->SiteAdmin)){
 	uf_fail(__("You must be a site admin to add images"));
 }
 
-$timestamp   = isset($_POST['timestamp']) ? $_POST['timestamp'] : '';
 $token       = isset($_POST['token']) ? $_POST['token'] : '';
-$verifyToken = md5('unique_salt' . $timestamp);
+$verifyToken = csrf_token();
 if(!hash_equals($verifyToken, (string)$token)){
 	uf_fail(__("Token mismatch"));
 }

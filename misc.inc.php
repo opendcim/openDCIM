@@ -389,6 +389,14 @@ function __($string){
 	}
 }
 
+// Generate a more secure session token
+function csrf_token() {
+	if (session_status() !== PHP_SESSION_ACTIVE) session_start();
+	if (empty($_SESSION['csrf'])) {
+		$_SESSION['csrf'] = bin2hex(random_bytes(32));
+	}
+	return $_SESSION['csrf'];
+}
 
 /**
  * Parse a string which contains numeric or alpha repetition specifications. It
