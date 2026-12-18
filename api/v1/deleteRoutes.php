@@ -64,49 +64,65 @@ $app->delete( '/powerport/{deviceid}', function( Request $request, Response $res
 	$pp->DeviceID=$deviceid;
 	$vars = $request->getQueryParams() ?: $request->getParsedBody();
 
-	foreach($vars as $prop => $val){
-		if ( property_exists( $pp, $prop )) {
-			$pp->$prop=$val;
-		}
-	}
+	$dev=new Device();
+	$dev->DeviceID=$deviceid;
 
-	function updatedevice($deviceid){
-		$dev=new Device();
-		$dev->DeviceID=$deviceid;
-		$dev->GetDevice();
-		$dev->PowerSupplyCount=$dev->PowerSupplyCount-1;
-		$dev->UpdateDevice();
-	}
-
-	// If this port isn't the last port then we're gonna shuffle ports to keep the ids in orderish
-	$portlist=$pp->getPorts();
-	$lastport=end($portlist);
-	if($lastport->PortNumber!=$pp->PortNumber){
-		foreach($lastport as $prop=>$value){
-			if($prop!="PortNumber"){
-				$pp->$prop=$value;
-			}
-		}
-		if($pp->updatePort()){
-			if($lastport->removePort()){
-				updatedevice($pp->DeviceID);
-				$r['error']=false;
-			}else{
-				$r['error']=true;
-			}
-		}else{
+	if(!$dev->GetDevice()){
+		$r['error']=true;
+		$r['errorcode']=404;
+		$r['message']=__("Device doesn't exist");
+	}else{
+		if($dev->Rights!="Write"){
 			$r['error']=true;
-		}
-	}else{ // Last available port, just delete it.
-		if($pp->removePort()){
-			updatedevice($pp->DeviceID);
-			$r['error']=false;
+			$r['errorcode']=403;
+			$r['message']=__("Unauthorized");
 		}else{
-			$r['error']=true;
+
+			foreach($vars as $prop => $val){
+				if ( property_exists( $pp, $prop )) {
+					$pp->$prop=$val;
+				}
+			}
+
+			function updatedevice($deviceid){
+				$dev=new Device();
+				$dev->DeviceID=$deviceid;
+				$dev->GetDevice();
+				$dev->PowerSupplyCount=$dev->PowerSupplyCount-1;
+				$dev->UpdateDevice();
+			}
+
+			// If this port isn't the last port then we're gonna shuffle ports to keep the ids in orderish
+			$portlist=$pp->getPorts();
+			$lastport=end($portlist);
+			if($lastport->PortNumber!=$pp->PortNumber){
+				foreach($lastport as $prop=>$value){
+					if($prop!="PortNumber"){
+						$pp->$prop=$value;
+					}
+				}
+				if($pp->updatePort()){
+					if($lastport->removePort()){
+						updatedevice($pp->DeviceID);
+						$r['error']=false;
+					}else{
+						$r['error']=true;
+					}
+				}else{
+					$r['error']=true;
+				}
+			}else{ // Last available port, just delete it.
+				if($pp->removePort()){
+					updatedevice($pp->DeviceID);
+					$r['error']=false;
+				}else{
+					$r['error']=true;
+				}
+			}
+
+			$r['errorcode']=200;
 		}
 	}
-
-	$r['errorcode']=200;
 
 	return $response->withJson($r, $r['errorcode']);
 });
