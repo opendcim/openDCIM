@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openDCIM\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 16:53-0600\n"
+"POT-Creation-Date: 2026-12-18 17:00-0600\n"
 "Language: en-us\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -3186,7 +3186,7 @@ msgid ""
 msgstr ""
 "This image will be permanently deleted and cannot be recovered. Are you sure?"
 
-#: index.php:11 report_sensors.php:7 repository_sync_ui.php:7 template.php:7
+#: index.php:11 report_sensors.php:7 repository_sync_ui.php:8 template.php:7
 msgid "Data Center Operations Metrics"
 msgstr "Data Center Operations Metrics"
 
