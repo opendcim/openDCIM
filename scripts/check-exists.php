@@ -13,7 +13,8 @@ foreach($config->ParameterArray as $option => $value){
 	}
 }
 $targetFolder=(isset($_POST['dir']) && in_array($_POST['dir'], $validDir))?$_POST['dir']:'';
-$targetFile=str_replace(' ','_',$_POST['filename']);
+$targetFile = basename(str_replace(array(' ', "\0"), array('_', ''), isset($_POST['filename']) ? $_POST['filename'] : ''));
+if ($targetFile === '') { echo 0; exit; }
 
 if (file_exists('..'.DIRECTORY_SEPARATOR.$targetFolder.DIRECTORY_SEPARATOR.$targetFile)) {
 	echo 1;

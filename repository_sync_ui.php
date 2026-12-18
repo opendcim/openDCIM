@@ -1,6 +1,7 @@
 <?php
 	require_once('db.inc.php');
 	require_once('facilities.inc.php');
+	$salt=csrf_token();
 
 //	Uncomment these if you need/want to set a title in the header
 //	$header=__("");
@@ -115,7 +116,7 @@
 	window.APIKey="<?php print $config->ParameterArray["APIKey"]; ?>";
 	window.UserID="<?php print $config->ParameterArray["APIUserID"]; ?>";
 <?php echo '
-	token="'.csrf_token().'";
+	var token="'.$salt.'";
 	var now="'.time().'";'
  ?>
 
