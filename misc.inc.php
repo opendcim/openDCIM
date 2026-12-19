@@ -232,21 +232,20 @@ function arsort2d ($array, $index){
  *
  */
 function extendsql($prop,$val,&$sql,$loose){
-	$method=($loose)?" LIKE \"%$val%\"":"=\"$val\"";
-	if($sql){
-		$sql.=" AND $prop$method";
-	}else{
-		$sql.="WHERE $prop$method";
-	}
+	global $dbh;
+	if(!preg_match('/^[A-Za-z_][A-Za-z0-9_]*$/',$prop)){ return; }   // identifier allow-list
+	$q=$dbh->quote($loose?"%$val%":$val);
+	$method=($loose)?" LIKE $q":"=$q";
+	$prop="`$prop`";
+	$sql.=($sql)?" AND $prop$method":"WHERE $prop$method";
 }
 
 function attribsql($attrib,$val,&$sql,$loose){
-	$method=($loose)?"AttributeID=$attrib AND Value LIKE \"%$val%\"":"AttributeID=$attrib AND Value=\"$val\"";
-	if($sql){
-		$sql .= " AND DeviceID IN (SELECT DeviceID FROM fac_DeviceCustomValue WHERE $method)";
-	} else {
-		$sql = "WHERE $method";
-	}
+	global $dbh;
+	$attrib=intval($attrib);
+	$q=$dbh->quote($loose?"%$val%":$val);
+	$method="AttributeID=$attrib AND Value".(($loose)?" LIKE $q":"=$q");
+	$sql.=($sql)?" AND DeviceID IN (SELECT DeviceID FROM fac_DeviceCustomValue WHERE $method)":"WHERE $method";
 }
 
 /*
