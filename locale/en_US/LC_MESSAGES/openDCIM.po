@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openDCIM\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 17:29-0600\n"
+"POT-Creation-Date: 2026-12-18 18:07-0600\n"
 "Language: en-us\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -113,7 +113,7 @@ msgstr ""
 #: report_power_utilization.php:163 report_project_outage_simulator.php:46
 #: report_project_outage_simulator.php:277 report_projects.php:154
 #: report_sensors.php:23 report_tags.php:33 report_xml_CFD.php:61
-#: search_export.php:149 zone.php:138 classes/Device.class.php:2632
+#: search_export.php:149 zone.php:138 classes/Device.class.php:2626
 #: classes/PowerDistribution.class.php:555
 msgid "Data Center"
 msgstr "Data Center"
@@ -125,7 +125,7 @@ msgstr "Data Center"
 #: report_contact.php:486 report_cost.php:469 report_exception.php:165
 #: report_exception.php:235 report_network_map.php:636
 #: report_project_outage_simulator.php:346 report_projects.php:153
-#: workorder.php:156 zone_stats.php:305 classes/Device.class.php:2632
+#: workorder.php:156 zone_stats.php:305 classes/Device.class.php:2626
 #: classes/PowerDistribution.class.php:555
 msgid "Cabinet"
 msgstr "Cabinet"
@@ -2234,12 +2234,12 @@ msgid "Measured Power"
 msgstr "Measured Power"
 
 #: dc_stats.php:301 report_sensors.php:26 zone_stats.php:290
-#: classes/Device.class.php:2572 classes/Device.class.php:2574
+#: classes/Device.class.php:2566 classes/Device.class.php:2568
 msgid "Temperature"
 msgstr "Temperature"
 
 #: dc_stats.php:302 report_sensors.php:27 zone_stats.php:291
-#: classes/Device.class.php:2578 classes/Device.class.php:2580
+#: classes/Device.class.php:2572 classes/Device.class.php:2574
 msgid "Humidity"
 msgstr "Humidity"
 
@@ -2417,7 +2417,7 @@ msgid "Error updating devices"
 msgstr "Error updating devices"
 
 #: device_templates.php:294 device_templates.php:306 paths.php:164
-#: scripts/ajax_tooltip.php:23 classes/Device.class.php:2670
+#: scripts/ajax_tooltip.php:23 classes/Device.class.php:2664
 msgid "Error"
 msgstr "Error"
 
@@ -2545,8 +2545,8 @@ msgstr "Front"
 #: device_templates.php:950 devices.php:445
 #: /home/runner/openDCIM/devices.php:2380 devices.php:2682 misc.inc.php:1150
 #: report_cabinets.php:180 report_cabinets.php:252 report_cabinets.php:293
-#: rowview.php:92 classes/Device.class.php:2211 classes/Device.class.php:2215
-#: classes/Device.class.php:2316 classes/Device.class.php:2319
+#: rowview.php:92 classes/Device.class.php:2205 classes/Device.class.php:2209
+#: classes/Device.class.php:2310 classes/Device.class.php:2313
 #: classes/DeviceTemplate.class.php:589 classes/DeviceTemplate.class.php:593
 msgid "Rear"
 msgstr "Rear"
@@ -2646,7 +2646,7 @@ msgid "Patch Panel"
 msgstr "Patch Panel"
 
 #: devices.php:931 /home/runner/openDCIM/devices.php:947
-#: classes/Device.class.php:2632
+#: classes/Device.class.php:2626
 msgid "Sensor"
 msgstr "Sensor"
 
@@ -5975,35 +5975,35 @@ msgstr "Measured on"
 msgid "Row "
 msgstr "Row "
 
-#: classes/Device.class.php:2572 classes/Device.class.php:2578
+#: classes/Device.class.php:2566 classes/Device.class.php:2572
 msgid "Critical"
 msgstr "Critical"
 
-#: classes/Device.class.php:2574 classes/Device.class.php:2580
+#: classes/Device.class.php:2568 classes/Device.class.php:2574
 msgid "Warning"
 msgstr "Warning"
 
-#: classes/Device.class.php:2601
+#: classes/Device.class.php:2595
 msgid "Data Center Sensor Alerts Report"
 msgstr "Data Center Sensor Alerts Report"
 
-#: classes/Device.class.php:2607 classes/PowerDistribution.class.php:530
+#: classes/Device.class.php:2601 classes/PowerDistribution.class.php:530
 msgid "MailFrom"
 msgstr "MailFrom"
 
-#: classes/Device.class.php:2614 classes/PowerDistribution.class.php:537
+#: classes/Device.class.php:2608 classes/PowerDistribution.class.php:537
 msgid "Facility Manager email address"
 msgstr "Facility Manager email address"
 
-#: classes/Device.class.php:2630
+#: classes/Device.class.php:2624
 msgid "Data Center Sensor Alerts"
 msgstr "Data Center Sensor Alerts"
 
-#: classes/Device.class.php:2632 classes/PowerDistribution.class.php:555
+#: classes/Device.class.php:2626 classes/PowerDistribution.class.php:555
 msgid "Value"
 msgstr "Value"
 
-#: classes/Device.class.php:2632 classes/PowerDistribution.class.php:555
+#: classes/Device.class.php:2626 classes/PowerDistribution.class.php:555
 msgid "Alert Level"
 msgstr "Alert Level"
 
