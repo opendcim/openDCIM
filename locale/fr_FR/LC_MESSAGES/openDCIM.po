@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openDCIM\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 08:13-0600\n"
+"POT-Creation-Date: 2026-12-19 10:55-0600\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2570,7 +2570,7 @@ msgid "Front"
 msgstr "Face avant"
 
 #: device_templates.php:950 devices.php:445
-#: /home/runner/openDCIM/devices.php:2380 devices.php:2682 misc.inc.php:1150
+#: /home/runner/openDCIM/devices.php:2380 devices.php:2682 misc.inc.php:1149
 #: report_cabinets.php:180 report_cabinets.php:252 report_cabinets.php:293
 #: rowview.php:92 classes/Device.class.php:2205 classes/Device.class.php:2209
 #: classes/Device.class.php:2310 classes/Device.class.php:2313
@@ -3342,186 +3342,186 @@ msgstr ""
 msgid "Selection Preview"
 msgstr "Aperçu de la sélection"
 
-#: misc.inc.php:866 storageroom.php:44 classes/Container.class.php:219
+#: misc.inc.php:865 storageroom.php:44 classes/Container.class.php:219
 msgid "General Storage Room"
 msgstr "Salle de stockage générale"
 
-#: misc.inc.php:990
+#: misc.inc.php:989
 msgid "Reports"
 msgstr "Rapports"
 
-#: misc.inc.php:992
+#: misc.inc.php:991
 msgid "Work Order"
 msgstr "Demande"
 
-#: misc.inc.php:996
+#: misc.inc.php:995
 msgid "Rack Request Form"
 msgstr "Formulaire de demande"
 
-#: misc.inc.php:999 misc.inc.php:1000
+#: misc.inc.php:998 misc.inc.php:999
 msgid "User Administration"
 msgstr "Gestion des Utilisateurs"
 
-#: misc.inc.php:1000
+#: misc.inc.php:999
 msgid "Dept. Administration"
 msgstr "Gestion des départements"
 
-#: misc.inc.php:1001 misc.inc.php:1002
+#: misc.inc.php:1000 misc.inc.php:1001
 msgid "Issue Escalation"
 msgstr "Règle d'escalade en cas de problème"
 
-#: misc.inc.php:1001
+#: misc.inc.php:1000
 msgid "Time Periods"
 msgstr "Délai"
 
-#: misc.inc.php:1002
+#: misc.inc.php:1001
 msgid "Escalation Rules"
 msgstr "Règles d'escalade"
 
-#: misc.inc.php:1003
+#: misc.inc.php:1002
 msgid "Project Catalog"
 msgstr "Gestion des projets référencés"
 
-#: misc.inc.php:1006 misc.inc.php:1008 misc.inc.php:1022 misc.inc.php:1023
+#: misc.inc.php:1005 misc.inc.php:1007 misc.inc.php:1021 misc.inc.php:1022
 msgid "Template Management"
 msgstr "Gestion des modèles"
 
-#: misc.inc.php:1006
+#: misc.inc.php:1005
 msgid "Edit Device Templates"
 msgstr "Gestion des modèles d'équipements"
 
-#: misc.inc.php:1007 misc.inc.php:1027 misc.inc.php:1028 misc.inc.php:1029
-#: misc.inc.php:1030 misc.inc.php:1031
+#: misc.inc.php:1006 misc.inc.php:1026 misc.inc.php:1027 misc.inc.php:1028
+#: misc.inc.php:1029 misc.inc.php:1030
 msgid "Infrastructure Management"
 msgstr "Gestion Infrastructure"
 
-#: misc.inc.php:1007
+#: misc.inc.php:1006
 msgid "Edit Cabinets"
 msgstr "Gestion des baies"
 
-#: misc.inc.php:1008
+#: misc.inc.php:1007
 msgid "Device Image Management"
 msgstr "Gestion des images (Equipements & Plans)"
 
-#: misc.inc.php:1011 misc.inc.php:1012 misc.inc.php:1013 misc.inc.php:1014
-#: misc.inc.php:1015 misc.inc.php:1016 misc.inc.php:1017 misc.inc.php:1018
-#: misc.inc.php:1019
+#: misc.inc.php:1010 misc.inc.php:1011 misc.inc.php:1012 misc.inc.php:1013
+#: misc.inc.php:1014 misc.inc.php:1015 misc.inc.php:1016 misc.inc.php:1017
+#: misc.inc.php:1018
 msgid "Bulk Importer"
 msgstr "Importation de données"
 
-#: misc.inc.php:1011
+#: misc.inc.php:1010
 msgid "Import Container/Datacenter/Zone/Row"
 msgstr "Importation Rattachement/Data Center/Zone/Travée"
 
-#: misc.inc.php:1012
+#: misc.inc.php:1011
 msgid "Import User Accounts"
 msgstr "Importation des comptes utilisateurs"
 
-#: misc.inc.php:1013
+#: misc.inc.php:1012
 msgid "Import Departments/Customers"
 msgstr "Importation des départements"
 
-#: misc.inc.php:1014
+#: misc.inc.php:1013
 msgid "Import Device Templates"
 msgstr "Importation de modèles d'équipements"
 
-#: misc.inc.php:1015
+#: misc.inc.php:1014
 msgid "Import New Cabinets"
 msgstr "Importation de nouvelles baies"
 
-#: misc.inc.php:1016
+#: misc.inc.php:1015
 msgid "Import New Devices"
 msgstr "Importation de nouveaux équipements"
 
-#: misc.inc.php:1017
+#: misc.inc.php:1016
 msgid "Import Network Connections"
 msgstr "Importation de chaines de liaisons"
 
-#: misc.inc.php:1018
+#: misc.inc.php:1017
 msgid "Import Power Connections"
 msgstr "Importation des connexions électriques"
 
-#: misc.inc.php:1019
+#: misc.inc.php:1018
 msgid "Process Bulk Moves"
 msgstr "Déplacement des équipements en masse"
 
-#: misc.inc.php:1022
+#: misc.inc.php:1021
 msgid "Edit Manufacturers"
 msgstr "Gestion des constructeurs"
 
-#: misc.inc.php:1023
+#: misc.inc.php:1022
 msgid "Repository Sync"
 msgstr "Synchronisation avec le dépôt"
 
-#: misc.inc.php:1024 misc.inc.php:1025 misc.inc.php:1026
+#: misc.inc.php:1023 misc.inc.php:1024 misc.inc.php:1025
 msgid "Materiel Management"
 msgstr "Pièces détachées/fournitures"
 
-#: misc.inc.php:1024
+#: misc.inc.php:1023
 msgid "Manage Supply Bins"
 msgstr "Gestion des bacs de pièces détachées/fournitures"
 
-#: misc.inc.php:1025
+#: misc.inc.php:1024
 msgid "Manage Supplies"
 msgstr "Gestion des pièces détachées"
 
-#: misc.inc.php:1026
+#: misc.inc.php:1025
 msgid "Manage Disposal Methods"
 msgstr "Gestion des mécanismes de sorties des équipements"
 
-#: misc.inc.php:1027
+#: misc.inc.php:1026
 msgid "Edit Data Centers"
 msgstr "Gestion des salles (Data centers)"
 
-#: misc.inc.php:1028
+#: misc.inc.php:1027
 msgid "Edit Containers"
 msgstr "Gestion des rattachements"
 
-#: misc.inc.php:1029
+#: misc.inc.php:1028
 msgid "Edit Zones"
 msgstr "Gestion des zones"
 
-#: misc.inc.php:1030
+#: misc.inc.php:1029
 msgid "Edit Rows of Cabinets"
 msgstr "Gestion des travées de baies"
 
-#: misc.inc.php:1031
+#: misc.inc.php:1030
 msgid "Facilities Image Management"
 msgstr "Gestion des images (équipements, plans de salles)"
 
-#: misc.inc.php:1032
+#: misc.inc.php:1031
 msgid "Power Management"
 msgstr "Gestion Electrique"
 
-#: misc.inc.php:1032
+#: misc.inc.php:1031
 msgid "Edit Power Panels"
 msgstr "Editer les tableaux électriques"
 
-#: misc.inc.php:1033 misc.inc.php:1034
+#: misc.inc.php:1032 misc.inc.php:1033
 msgid "Path Connections"
 msgstr "Chaines de liaisons"
 
-#: misc.inc.php:1033
+#: misc.inc.php:1032
 msgid "View Path Connection"
 msgstr "Voir les chaines de liaisons"
 
-#: misc.inc.php:1034
+#: misc.inc.php:1033
 msgid "Make Path Connection"
 msgstr "Editer/Créer une chaine de liaison"
 
-#: misc.inc.php:1035
+#: misc.inc.php:1034
 msgid "Edit Configuration"
 msgstr "Gestion la configuration serveur"
 
-#: misc.inc.php:1042 misc.inc.php:1046 misc.inc.php:1050
+#: misc.inc.php:1041 misc.inc.php:1045 misc.inc.php:1049
 msgid "Logout"
 msgstr "Déconnexion"
 
-#: misc.inc.php:1153 report_cabinets.php:183
+#: misc.inc.php:1152 report_cabinets.php:183
 msgid "Side"
 msgstr "Côté"
 
-#: misc.inc.php:1257
+#: misc.inc.php:1256
 msgid "Putin khuylo!"
 msgstr ""
 
@@ -5542,19 +5542,19 @@ msgstr "Port non trouvé pour le modèle ayant l'id: "
 msgid "No slots found for TemplateID: "
 msgstr "Pas d'emplacement trouvé pour le modèle ayant l'Id:"
 
-#: api/v1/getRoutes.php:1175
+#: api/v1/getRoutes.php:1179
 msgid "No sensor readings found with SensorID "
 msgstr "Aucune donnée trouvée pour le capteur ayant l'Id "
 
-#: api/v1/getRoutes.php:1227
+#: api/v1/getRoutes.php:1231
 msgid "No PDU Stats found with PDUID "
 msgstr "Aucune donnée trouvée pour le bandeau de prise ayant l'Id  "
 
-#: api/v1/getRoutes.php:1279
+#: api/v1/getRoutes.php:1283
 msgid "No VM information found with VMIndex "
 msgstr "Aucune information trouvé avec l'index "
 
-#: api/v1/getRoutes.php:1331
+#: api/v1/getRoutes.php:1335
 msgid "No Powerpanel information found for PanelID "
 msgstr ""
 "Aucuns information sur des disjoncteurs trouvé pour le tableau avec l'id  "
