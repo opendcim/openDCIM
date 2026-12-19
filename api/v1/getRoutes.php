@@ -386,7 +386,7 @@ $app->get( '/device', function(Request $request, Response $response) {
 			$loose = true;
 		} elseif (strtoupper($prop) == "ATTRIBUTES" ) {
 			$outputAttr = explode( ",", $val );
-		} else {
+		} elseif( property_exists( $dev, $prop ) ) {
 			$dev->$prop=$val;
 		}
 	}
@@ -1058,7 +1058,9 @@ $app->get( '/zone', function(Request $request, Response $response) {
 	$r['errorcode']=200;
 	$vars = $request->getQueryParams() ?: $request->getParsedBody();
 	foreach($vars as $prop => $val){
-		$zone->$prop=$val;
+		if( property_exists( $zone, $prop ) ) {
+			$zone->$prop=$val;
+		}
 	}
 	$r['zone']=$zone->Search(true);
 
@@ -1105,7 +1107,9 @@ $app->get( '/cabrow', function(Request $request, Response $response) {
 	$vars = $request->getQueryParams() ?: $request->getParsedBody();
 
 	foreach($vars as $prop => $val){
-		$cabrow->$prop=$val;
+		if( property_exists( $cabrow, $prop ) ) {
+			$cabrow->$prop=$val;
+		}
 	}
 	$r['cabrow']=$cabrow->Search(true);
 

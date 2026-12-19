@@ -73,6 +73,8 @@ class People {
 		$this->SiteAdmin=intval($this->SiteAdmin);
 		$this->Disabled=intval($this->Disabled);
 		$this->ExpirationDate=sanitize($this->ExpirationDate);
+		$this->APIKey=sanitize($this->APIKey);
+		$this->LastActivity=sanitize($this->LastActivity);
 	}
 	
 	function MakeDisplay(){
@@ -466,6 +468,13 @@ class People {
 	}
 
 	function Search($indexedbyid=false,$loose=false){
+		// needed to check for the currently logged in user's properties
+		global $person;
+
+		// hide the api key to prevent disclosure and the last activity because some internet asshole(adam) cares
+		$sensitive=array('APIKEY','LASTACTIVITY');
+		$canfilter=(isset($person) && is_object($person) && $person->ContactAdmin);
+
 		$o=array();
 		// Store any values that have been added before we make them safe 
 		foreach($this as $prop => $val){
@@ -480,6 +489,14 @@ class People {
 		// This will store all our extended sql
 		$sqlextend="";
 		foreach($o as $prop => $val){
+			// Ignore anything that isn't a declared property of this class
+			if(!property_exists('People',$prop)){
+				continue;
+			}
+			// prevent an empty sql equals match which would return everything
+			if(!$canfilter && in_array(strtoupper($prop),$sensitive)){
+				return array();
+			}
 			extendsql($prop,$this->$prop,$sqlextend,$loose);
 		}
 		$sql="SELECT * FROM fac_People $sqlextend ORDER BY LastName ASC, FirstName ASC;";
