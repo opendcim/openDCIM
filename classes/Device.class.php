@@ -1617,34 +1617,25 @@ class Device {
 		error_log(join(',',$not_want_tags));
 		*/
 		$num_want_tags = count($want_tags);
+		$params = array();
+		$want_conditions = array();
+		foreach ($want_tags as $i => $t) {
+			$placeholder = ":want{$i}";
+			$want_conditions[] = "UCASE(Want.Name) LIKE UCASE($placeholder)";
+			$params[$placeholder] = "%$t%";
+		}
 		if (count($want_tags)) {
-			// This builds the part of the query that looks for all tags we want.
-			// First, some basic SQL to start with
-			$sql .= 'AND c.TagId in ( ';
-			$sql .= 'SELECT Want.TagId from fac_Tags Want WHERE ';
-
-			// Loop over the tags we want.
-			$want_sql = sprintf("UCASE(Want.Name) LIKE UCASE('%%%s%%')", array_shift($want_tags));
-			foreach ($want_tags as $t) {
-				$want_sql .= sprintf(" OR UCASE(Want.Name) LIKE UCASE('%%%s%%')", $t);
-			}
-
-			$sql .= "( $want_sql ) )"; //extra parens for closing sub-select
-
+			$sql.='AND c.TagId IN (SELECT Want.TagId FROM fac_Tags Want WHERE ('.implode(' OR ',$want_conditions).'))';
 		}
 
-		//only include this section if we have negative tags
+		$not_conditions = array();
+		foreach ($not_want_tags as $i => $t) {
+			$placeholder = ":not{$i}";
+			$not_conditions[] = "UCASE(T.Name) LIKE UCASE($placeholder)";
+			$params[$placeholder] = "%$t%";
+		}
 		if (count($not_want_tags)) {
-			$sql .= 'AND a.DeviceID NOT IN ( ';
-			$sql .= 'SELECT D.DeviceID FROM fac_Device D, fac_DeviceTags DT, fac_Tags T ';
-			$sql .= 'WHERE D.DeviceID = DT.DeviceID ';
-			$sql .= '  AND DT.TagID=T.TagID ';
-
-			$not_want_sql = sprintf("UCASE(T.Name) LIKE UCASE('%%%s%%')", array_shift($not_want_tags));
-            foreach ($not_want_tags as $t) {
-                $not_want_sql .= sprintf(" OR UCASE(c.Name) LIKE UCASE('%%%s%%')", $t);
-            }
-			$sql .= "  AND ( $not_want_sql ) )"; //extra parens to close sub-select
+			$sql .= 'AND a.DeviceID NOT IN (SELECT D.DeviceID FROM fac_Device D, fac_DeviceTags DT, fac_Tags T WHERE D.DeviceID = DT.DeviceID AND DT.TagID = T.TagID AND ('.implode(' OR ',$not_conditions).'))';
 		}
 
 		// This bit of magic filters out the results that don't match enough tags.
@@ -1654,7 +1645,10 @@ class Device {
 
 		$deviceList = array();
 
-		foreach($dbh->query($sql) as $deviceRow){
+		$sth = $dbh->prepare($sql);
+		$sth->execute($params);
+
+		foreach($sth as $deviceRow){
 			$deviceList[$deviceRow["DeviceID"]]=Device::RowToObject($deviceRow);
 		}
 		
