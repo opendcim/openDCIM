@@ -10,6 +10,9 @@
 	$content="";
 	$person=new People();
 
+	// Prevent this page from attempting to authenticate if the config isn't set to ldap
+	if(AUTHENTICATION!="LDAP"){ http_response_code(404); exit; }
+
 	// Helper functions
 	if(!defined('LDAP_ESCAPE_FILTER')){
 		define('LDAP_ESCAPE_FILTER', 'Error Suppression');
