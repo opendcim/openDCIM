@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openDCIM\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 18:07-0600\n"
+"POT-Creation-Date: 2026-12-19 08:13-0600\n"
 "Language: zh-CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2344,7 +2344,7 @@ msgstr "openDCIM Department Contact Maintenance"
 msgid "Group to Administer"
 msgstr "网站管理小组"
 
-#: dept_groups.php:66 devices.php:2320 login_ldap.php:271 people_depts.php:66
+#: dept_groups.php:66 devices.php:2320 login_ldap.php:274 people_depts.php:66
 #: project_members.php:140 supplybin.php:207
 msgid "Submit"
 msgstr "提交"
@@ -3264,7 +3264,7 @@ msgstr "Virtualization Ratio"
 msgid "openDCIM Login"
 msgstr "openDCIM Login"
 
-#: login_ldap.php:126
+#: login_ldap.php:129
 msgid ""
 "Unable to bind to specified LDAP server with specified username/password.  "
 "Username:"
@@ -3272,15 +3272,15 @@ msgstr ""
 "Unable to bind to specified LDAP server with specified username/password.  "
 "Username:"
 
-#: login_ldap.php:148
+#: login_ldap.php:151
 msgid "LDAP search error, did not return a valid resource."
 msgstr "LDAP search error, did not return a valid resource."
 
-#: login_ldap.php:262
+#: login_ldap.php:265
 msgid "Username:"
 msgstr "Username:"
 
-#: login_ldap.php:266
+#: login_ldap.php:269
 msgid "Password:"
 msgstr "Password:"
 
