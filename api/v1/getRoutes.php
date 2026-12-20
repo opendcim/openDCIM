@@ -163,7 +163,7 @@ $app->get('/datacenter', function(Request $request, Response $response) use ($pe
 			$loose = true;
 		} elseif( strtoupper($prop) == "ATTRIBUTES" ) {
 			$outputAttr = explode( ",", $val );
-		} else {
+		} elseif( property_exists( $dc, $prop )) {
 			$dc->$prop = $val;
 		}
 	}
