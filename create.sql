@@ -1025,6 +1025,7 @@ INSERT INTO fac_Config VALUES
 	("AttrCountry", "", "Country", "string", ""),
 	("drawingpath", "assets/drawings/", "string", "string", "assets/drawings/"),
 	("picturepath", "assets/pictures/", "string", "string", "assets/pictures/"),
+	("notespath", "assets/notes/", "string", "string", "assets/notes/"),
 	("RackRequestsActions", "disabled", "Enabled/Disabled", "string", "disabled"),
   ('logretention', '0', 'days', 'integer', '0'),
   ('reportspath', 'assets/reports/', 'string', 'string', 'assets/reports/'),

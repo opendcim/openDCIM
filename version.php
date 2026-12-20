@@ -1,3 +1,3 @@
 <?php
-	define( "VERSION", "26.01" );
+	define( "VERSION", "26.02" );
 ?>

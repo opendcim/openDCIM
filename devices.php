@@ -2,6 +2,8 @@
 	require_once( 'db.inc.php' );
 	require_once( 'facilities.inc.php' );
 
+	$salt=csrf_token();
+
 	$subheader=__("Data Center Device Detail");
 
 	$dev=new Device();
@@ -1100,7 +1102,8 @@ $write=($dev->Rights=="Write")?true:$write;
   <link rel="stylesheet" href="css/print.css" type="text/css" media="print">
   <link rel="stylesheet" href="css/jquery-ui.css" type="text/css">
   <link rel="stylesheet" href="css/validationEngine.jquery.css" type="text/css">
-  <link rel="stylesheet" href="css/jquery-te-1.4.0.css" type="text/css">
+  <link rel="stylesheet" href="css/font-awesome-4.7.0.min.css" type="text/css">
+  <link rel="stylesheet" href="css/easymde-2.20.0.min.css" type="text/css">
   <style type="text/css">#div { border: 1px solid red; margin: -1px; }</style>
   <!--[if lt IE 9]>
   <link rel="stylesheet"  href="css/ie.css" type="text/css" />
@@ -1110,9 +1113,13 @@ $write=($dev->Rights=="Write")?true:$write;
   <script type="text/javascript" src="scripts/mdetect.js"></script>
   <script type="text/javascript" src="scripts/jquery.validationEngine-en.js"></script>
   <script type="text/javascript" src="scripts/jquery.validationEngine.js"></script>
-  <script type="text/javascript" src="scripts/jquery-te-1.4.0.js"></script>
+  <script type="text/javascript" src="scripts/easymde-2.20.0.min.js"></script>
   <script type="text/javascript" src="scripts/jquery.textext.js"></script>
   <script type="text/javascript" src="scripts/common.js?v<?php echo filemtime('scripts/common.js');?>"></script>
+  <script type="text/javascript">
+	token="<?php echo $salt; ?>";
+	notespath="<?php echo $config->ParameterArray['notespath']; ?>";
+  </script>
 
 <SCRIPT type="text/javascript" >
 var nextField;
@@ -2000,7 +2007,13 @@ echo '
 	<div class="table">
 		<div>
 		  <div><label for="Notes">',__("Notes"),'</label></div>
-		  <div><textarea name="Notes" id="Notes" cols="40" rows="8">',$dev->Notes,'</textarea></div>
+		  <div>';
+if($write){
+	echo '<textarea name="Notes" id="Notes" class="notes-markdown" cols="40" rows="8">',$dev->Notes,'</textarea>';
+}else{
+	echo '<div class="notes-rendered" id="Notes">',render_notes($dev->Notes),'</div>';
+}
+echo '</div>
 		</div>
 	</div> <!-- END div.table -->
 </div><!-- END div.left -->
@@ -2749,11 +2762,6 @@ print "<!--				<div>".__("Panel")."</div> -->
 </div><!-- END div.main -->
 </div><!-- END div.page -->
 
-<?php
-	// disables the jqte editor for Notes if no write access.       
-	if ($write) { $nojqte="no";} else { $nojqte="yes";}
-	echo '<div><input type="hidden" name="disablejqte" id="disablejqte" value="',$nojqte,'"></div>';
-?>
 
 <script type="text/javascript">
 	var portrights=$.parseJSON('<?php echo json_encode($jsondata); ?>');

@@ -284,5 +284,6 @@ if(!file_exists($targetFile)){
 	uf_fail(__("Couldn't complete file move"));
 }
 
+$status['filepath'] = $safeName;
 uf_respond($status);
 ?>

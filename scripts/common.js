@@ -160,56 +160,87 @@ function urlify(text) {
 
 
 
-//Notes render function
-function editnotes(button){
-	button.val('preview').text('Preview');
-	var a=button.next('div');
-	button.next('div').remove();
-	button.next('textarea').jqte({
-		b: false,
-		i: false,
-		center: false,
-		color: false,
-		fsize: false,
-		format: false,
-		indent: false,
-		link: true,
-		left: false,
-		ol: false,
-		outdent: false,
-		p: false,
-		remove: false,
-		right: false,
-		rule: false,
-		source: false,
-		status: true,
-		sub: false,
-		strike: false,
-		sup: false,
-		title: false,
-		u: false,
-		ul: false
+// Notes editor: Markdown source only. Read-only viewers never see this at
+// all -- the server renders Notes to safe HTML directly (see render_notes()
+// in misc.inc.php) and only writers get a textarea to attach an editor to.
+// token/notespath are page-level globals emitted by devices.php, cabinets.php
+// and device_templates.php; if a page hasn't set them (no write access, no
+// Notes field on that page), initnoteseditor() has nothing to attach to.
+// Shared by both the drag-and-drop/paste path (EasyMDE's own imageUploadFunction
+// hook) and the custom toolbar button below, so there's one upload codepath.
+function uploadnoteimage(file, onSuccess, onError){
+	var fd=new FormData();
+	fd.append('Filedata', file);
+	fd.append('dir', notespath);
+	fd.append('token', token);
+	fd.append('timestamp', Date.now());
+	$.ajax({
+		url: 'scripts/uploadifive.php',
+		type: 'POST',
+		data: fd,
+		processData: false,
+		contentType: false,
+		dataType: 'json'
+	}).done(function(r){
+		if(r && r.filepath){
+			onSuccess(notespath+r.filepath);
+		}else{
+			onError((r && r.message) ? r.message : 'Upload failed');
+		}
+	}).fail(function(){
+		onError('Upload failed');
 	});
-	$('.jqte').show();
-	resize();
 }
 
-function rendernotes(button){
-	button.val('edit').text('Edit');
-	var w=button.next('div').outerWidth();
-	var h=$('.jqte').outerHeight();
-	if(h>0){
-		h=h+'px';
-	}else{
-		h="auto";
-	}
-	$('.jqte').hide();
-	button.after('<div id="preview">'+$('#Notes,#notes').val()+'</div>');
-	button.next('div').css({'width': w+'px', 'height' : h}).find('a').each(function(){
-		$(this).attr('target', '_new');
+function initnoteseditor(){
+	$('.notes-markdown').each(function(){
+		var ta=this;
+		var mde=new EasyMDE({
+			element: ta,
+			autoDownloadFontAwesome: false,
+			spellChecker: false,
+			status: false,
+			// EasyMDE's stock "image" toolbar button only ever inserts a
+			// ![](https://) placeholder for the user to type a URL into --
+			// that's the library's documented default, not something our
+			// upload hook changes. Replace it with one that actually opens a
+			// file picker and uploads through the same endpoint drag-and-drop
+			// uses below.
+			toolbar: ["bold","italic","heading","|","quote","unordered-list","ordered-list","|","link",
+				{
+					name: "image",
+					action: function(editor){
+						var input=document.createElement('input');
+						input.type='file';
+						input.accept='image/png,image/jpeg,image/gif';
+						input.style.display='none';
+						document.body.appendChild(input);
+						input.addEventListener('change', function(){
+							var file=input.files && input.files[0];
+							document.body.removeChild(input);
+							if(!file){ return; }
+							var alt=file.name.replace(/\.[^.]+$/, '');
+							uploadnoteimage(file, function(url){
+								editor.codemirror.replaceSelection('!['+alt+']('+url+')');
+							}, function(msg){
+								alert(msg || 'Upload failed');
+							});
+						});
+						input.click();
+					},
+					className: "fa fa-image",
+					title: "Insert Image"
+				},
+				"|","preview","guide"],
+			uploadImage: true,
+			imageMaxSize: 5 * 1024 * 1024,
+			imageAccept: "image/png,image/jpeg,image/gif",
+			imageUploadFunction: uploadnoteimage
+		});
+		// Default to rendered view, not raw Markdown source. The toolbar's
+		// "preview" (eye) icon toggles back to the source view to edit.
+		mde.togglePreview();
 	});
-	$('#Notes,#notes').html($('#Notes,#notes').val()).hide(); // we still need this field to submit it with the form
-	resize();
 }
 
 /*!
@@ -263,32 +294,7 @@ $(document).ready(function(){
 		sneaky = new ScrollSneak(location.hostname);
 	})();
 
-	$('#Notes,#notes').each(function(){
-		$(this).before('<button type="button" id="editbtn"></button>');
-		if($(this).val()!=''){
-			rendernotes($('#editbtn'));
-		}else{
-			editnotes($('#editbtn'));
-		}
-
-		try {
-			var disable = document.getElementById('disablejqte').value;
-			if (disable == 'yes') {
-				$('.jqte_editor').prop('contenteditable','false');
-				$('.jqte_toolbar').hide();
-				$('#editbtn').hide();
-			}
-		} catch(e) {}
-	});
-
-	$('#editbtn').click(function(){
-		var button=$(this);
-		if($(this).val()=='edit'){
-			editnotes(button);
-		}else{
-			rendernotes(button);
-		}
-	});
+	initnoteseditor();
 
 	// The container helper function needs the menu to be visible 
 	function manglecontainer(){

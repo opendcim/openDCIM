@@ -163,7 +163,9 @@ class Device {
 		$this->InstallDate=sanitize($this->InstallDate);
 		$this->WarrantyCo=sanitize($this->WarrantyCo);
 		$this->WarrantyExpire=sanitize($this->WarrantyExpire);
-		$this->Notes=sanitize($this->Notes,false);
+		// Notes is Markdown source now (rendered via render_notes()), not HTML,
+		// so no tag allowlist is needed here; plain full sanitize is enough.
+		$this->Notes=sanitize($this->Notes);
 		$this->Status=in_array( $this->Status, $validStatus )?$this->Status:"Reserved";
 		$this->HalfDepth=intval($this->HalfDepth);
 		$this->BackSide=intval($this->BackSide);

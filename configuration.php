@@ -870,7 +870,7 @@
 
 		// General - Site Specific Paths
 
-		$('#drawingpath, #picturepath, #reportspath').click(function(){
+		$('#drawingpath, #picturepath, #reportspath, #notespath').click(function(){
 			var input=this;
 			var originalvalue=this.value;
 			$.get('',{dl: this.value}).done(function(data){
@@ -2042,6 +2042,11 @@ echo '<div class="main">
 				<div>
 					<div><label for="reportspath">',__("Relative path for Local/Custom Reports"),'</label></div>
 					<div><input type="text" id="reportspath" defaultvalue="',$config->defaults["reportspath"],'" name="reportspath" value="',$config->ParameterArray["reportspath"],'" class="validate[required,custom[endWithSlashConfigurationPage]]">
+					</div>
+				</div>
+				<div>
+					<div><label for="notespath">',__("Relative path for images embedded in Notes"),'</label></div>
+					<div><input type="text" id="notespath" defaultvalue="',$config->defaults["notespath"],'" name="notespath" value="',$config->ParameterArray["notespath"],'" class="validate[required,custom[endWithSlashConfigurationPage]]">
 					</div>
 				</div>
 			</div> <!-- end table -->			

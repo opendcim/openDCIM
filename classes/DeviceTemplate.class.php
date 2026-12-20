@@ -63,7 +63,9 @@ class DeviceTemplate {
 		$this->DeviceType=(in_array($this->DeviceType, $validDeviceTypes))?$this->DeviceType:'Server';
 		$this->PSCount=intval($this->PSCount);
 		$this->NumPorts=intval($this->NumPorts);
-        $this->Notes=sanitize($this->Notes,false);
+        // Notes is Markdown source now (rendered via render_notes()), not HTML,
+        // so no tag allowlist is needed here; plain full sanitize is enough.
+        $this->Notes=sanitize($this->Notes);
         $this->FrontPictureFile=sanitize($this->FrontPictureFile);
 	    $this->RearPictureFile=sanitize($this->RearPictureFile);
 		$this->ChassisSlots=intval($this->ChassisSlots);

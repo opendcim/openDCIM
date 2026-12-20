@@ -407,7 +407,7 @@ $body.='<div id="infopanel">
 	<fieldset id="cabnotes">
 		<legend>'.__("Cabinet Notes").'</legend>
 		<div>
-			'.$cab->Notes.'
+			'.render_notes($cab->Notes).'
 		</div>
 	</fieldset>
 

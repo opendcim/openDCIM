@@ -1343,4 +1343,65 @@ function refreshCountries() {
 		return false;
 	}
 }
+
+/*	render_notes()
+
+	Notes fields (fac_Device.Notes, fac_Cabinet.Notes, fac_DeviceTemplate.Notes) are
+	stored as Markdown source. This renders that source to safe, display-ready HTML.
+
+	Records created before this change still contain raw HTML from the old jqte
+	editor. Rather than run a one-time data migration, we detect that case on the
+	fly and convert it: a value that looks like HTML is passed through
+	league/html-to-markdown first, turning it back into Markdown source, and the
+	result (old content or new content, now always Markdown) is rendered the same
+	way. Nothing is written back to the database by this function; the conversion
+	is re-done on every read until the record is edited and re-saved, at which
+	point it's saved as Markdown and this branch is no longer needed for it.
+
+	CommonMark is configured defensively: html_input=>escape means any literal
+	HTML a user types in the Markdown source (intentionally or not) is escaped as
+	text rather than rendered, and allow_unsafe_links=>false blocks javascript:/
+	data: and similar link schemes. Nothing else needs to sanitize this value
+	before it's echoed into a page.
+*/
+function render_notes($source){
+	if(trim((string)$source)===""){
+		return "";
+	}
+
+	// Heuristic: looks like it contains an HTML tag -> treat as legacy content
+	// and convert back to Markdown source first.
+	if(preg_match('/<\s*[a-zA-Z][a-zA-Z0-9]*(\s[^<>]*)?>/', $source)){
+		static $htmlConverter = null;
+		if($htmlConverter === null){
+			$htmlConverter = new League\HTMLToMarkdown\HtmlConverter([
+				'strip_tags'      => true,  // drop anything that isn't representable in Markdown
+				'remove_nodes'    => 'script style',
+			]);
+		}
+		try {
+			$source = $htmlConverter->convert($source);
+		} catch (\Exception $e) {
+			error_log("render_notes::HtmlConverter error: ".$e->getMessage());
+			// fall through and render the original string as literal (escaped) text
+		}
+	}
+
+	static $mdConverter = null;
+	if($mdConverter === null){
+		$environment = new League\CommonMark\Environment\Environment([
+			'html_input'         => 'escape',
+			'allow_unsafe_links' => false,
+		]);
+		$environment->addExtension(new League\CommonMark\Extension\CommonMark\CommonMarkCoreExtension());
+		$mdConverter = new League\CommonMark\MarkdownConverter($environment);
+	}
+
+	try {
+		return (string)$mdConverter->convert($source);
+	} catch (\Exception $e) {
+		error_log("render_notes::MarkdownConverter error: ".$e->getMessage());
+		return htmlspecialchars($source, ENT_QUOTES, 'UTF-8');
+	}
+}
 ?>

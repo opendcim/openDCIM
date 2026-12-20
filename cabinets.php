@@ -2,6 +2,8 @@
 	require_once( 'db.inc.php' );
 	require_once( 'facilities.inc.php' );
 
+	$salt=csrf_token();
+
 	$subheader=__("Data Center Cabinet Inventory");
 
 	$cab=new Cabinet();
@@ -141,7 +143,8 @@
   <link rel="stylesheet" href="css/inventory.php" type="text/css">
   <link rel="stylesheet" href="css/jquery-ui.css" type="text/css">
   <link rel="stylesheet" href="css/validationEngine.jquery.css" type="text/css">
-  <link rel="stylesheet" href="css/jquery-te-1.4.0.css" type="text/css">
+  <link rel="stylesheet" href="css/font-awesome-4.7.0.min.css" type="text/css">
+  <link rel="stylesheet" href="css/easymde-2.20.0.min.css" type="text/css">
   <!--[if lt IE 9]>
   <link rel="stylesheet"  href="css/ie.css" type="text/css">
   <![endif]-->
@@ -149,9 +152,13 @@
   <script type="text/javascript" src="scripts/jquery-ui.min.js"></script>
   <script type="text/javascript" src="scripts/jquery.validationEngine-en.js"></script>
   <script type="text/javascript" src="scripts/jquery.validationEngine.js"></script>
-  <script type="text/javascript" src="scripts/jquery-te-1.4.0.min.js"></script>
+  <script type="text/javascript" src="scripts/easymde-2.20.0.min.js"></script>
   <script type="text/javascript" src="scripts/jquery.textext.js"></script>
   <script type="text/javascript" src="scripts/common.js?v<?php echo filemtime('scripts/common.js');?>"></script>
+  <script type="text/javascript">
+	token="<?php echo $salt; ?>";
+	notespath="<?php echo $config->ParameterArray['notespath']; ?>";
+  </script>
 
   <script type="text/javascript">
 	$(document).ready(function() {
@@ -339,7 +346,13 @@ echo '</select></div>
 <div class="table">
 	<div>
 	  <div><label for="notes">',__("Notes"),'</label></div>
-	  <div><textarea name="notes" id="notes" cols="40" rows="8">',$cab->Notes,'</textarea></div>
+	  <div>';
+if($write){
+	echo '<textarea name="notes" id="notes" class="notes-markdown" cols="40" rows="8">',$cab->Notes,'</textarea>';
+}else{
+	echo '<div class="notes-rendered" id="notes">',render_notes($cab->Notes),'</div>';
+}
+echo '</div>
 	</div>
 <div class="caption">';
 

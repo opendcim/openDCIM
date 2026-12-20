@@ -71,7 +71,9 @@ class Cabinet {
 		$this->MapX2=abs((is_numeric($this->MapX2)?$this->MapX2:0));
 		$this->MapY2=abs((is_numeric($this->MapY2)?$this->MapY2:0));
 		$this->FrontEdge=in_array($this->FrontEdge, array("Top","Right","Left","Bottom"))?$this->FrontEdge:"Top";
-		$this->Notes=sanitize($this->Notes,false);
+		// Notes is Markdown source now (rendered via render_notes()), not HTML,
+		// so no tag allowlist is needed here; plain full sanitize is enough.
+		$this->Notes=sanitize($this->Notes);
 		$this->U1Position=in_array($this->U1Position, array("Top","Bottom","Default"))?$this->U1Position:"Default";
 	}
 

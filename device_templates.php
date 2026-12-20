@@ -96,7 +96,6 @@
 		$template->ShareToRepo=isset( $_POST['ShareToRepo'] ) ? 1 : 0;
 		$template->KeepLocal=isset( $_POST['KeepLocal'] ) ? 1 : 0;
 		$template->Notes=trim($_POST['Notes']);
-		$template->Notes=($template->Notes=="<br>")?"":$template->Notes;
 		$template->FrontPictureFile=$_POST['FrontPictureFile'];
 		$template->RearPictureFile=$_POST['RearPictureFile'];
 		$template->ChassisSlots=($template->DeviceType=="Chassis")?$_POST['ChassisSlots']:0;
@@ -346,7 +345,8 @@
   <link rel="stylesheet" href="css/jquery-ui.css" type="text/css">
   <link rel="stylesheet" href="css/imgareaselect-default.css" type="text/css">
   <link rel="stylesheet" href="css/validationEngine.jquery.css" type="text/css">
-  <link rel="stylesheet" href="css/jquery-te-1.4.0.css" type="text/css">
+  <link rel="stylesheet" href="css/font-awesome-4.7.0.min.css" type="text/css">
+  <link rel="stylesheet" href="css/easymde-2.20.0.min.css" type="text/css">
   <link rel="stylesheet" href="css/uploadifive.css" type="text/css">
   <!--[if lt IE 9]>
   <link rel="stylesheet"  href="css/ie.css" type="text/css">
@@ -361,13 +361,14 @@
   <script type="text/javascript" src="scripts/jquery.uploadifive.js"></script>
   <script type="text/javascript" src="scripts/jquery.validationEngine-en.js"></script>
   <script type="text/javascript" src="scripts/jquery.validationEngine.js"></script>
-  <script type="text/javascript" src="scripts/jquery-te-1.4.0.min.js"></script>
+  <script type="text/javascript" src="scripts/easymde-2.20.0.min.js"></script>
   <script type="text/javascript" src="scripts/jquery.textext.js"></script>
   <script type="text/javascript" src="scripts/jquery.imgareaselect.pack.js"></script>
   <script type="text/javascript" src="scripts/common.js?v<?php echo filemtime('scripts/common.js');?>"></script>
   <script type="text/javascript">
 	timestamp="<?php echo $timestamp; ?>";
 	token="<?php echo $salt; ?>";
+	notespath="<?php echo $config->ParameterArray['notespath']; ?>";
 	$(document).ready(function(){
 		$('#TemplateID').change(function(e){
 			location.href='device_templates.php?TemplateID='+this.value;
@@ -919,7 +920,13 @@ if ( $template->TemplateID > 0 && isset( $deviceList ) ) {
 	echo '
 <div>
    <div><label for="Notes">',__("Notes"),'</label></div>
-   <div><textarea name="Notes" id="Notes" cols="40" rows="8">',$template->Notes,'</textarea></div>
+   <div>';
+if($person->WriteAccess){
+	echo '<textarea name="Notes" id="Notes" class="notes-markdown" cols="40" rows="8">',$template->Notes,'</textarea>';
+}else{
+	echo '<div class="notes-rendered" id="Notes">',render_notes($template->Notes),'</div>';
+}
+echo '</div>
 </div>
 <div class="caption">';
 
