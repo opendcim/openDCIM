@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openDCIM\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 10:55-0600\n"
+"POT-Creation-Date: 2026-12-20 16:38-0600\n"
 "Language: pt-br\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -109,7 +109,7 @@ msgstr ""
 "Os seguintes valores na no arquivo de importação requerem entradas no "
 "openDCIM para que você possa prosseguir."
 
-#: bulk_importer.php:213 cabinets.php:258 cabnavigator.php:51 cabrow.php:166
+#: bulk_importer.php:213 cabinets.php:265 cabnavigator.php:51 cabrow.php:166
 #: /home/runner/openDCIM/pathmaker.php:496 pathmaker.php:508
 #: /home/runner/openDCIM/paths.php:605 report_cabinets.php:71
 #: report_diverse_power_exceptions.php:163 report_network_map.php:640
@@ -118,32 +118,32 @@ msgstr ""
 #: report_power_utilization.php:163 report_project_outage_simulator.php:46
 #: report_project_outage_simulator.php:277 report_projects.php:154
 #: report_sensors.php:23 report_tags.php:33 report_xml_CFD.php:61
-#: search_export.php:149 zone.php:138 classes/Device.class.php:2626
+#: search_export.php:149 zone.php:138 classes/Device.class.php:2628
 #: classes/PowerDistribution.class.php:555
 msgid "Data Center"
 msgstr "Data center"
 
-#: bulk_importer.php:223 bulk_moves.php:230 cabinets.php:246 dc_stats.php:317
-#: devices.php:2012 pathmaker.php:304 pathmaker.php:470
+#: bulk_importer.php:223 bulk_moves.php:230 cabinets.php:253 dc_stats.php:317
+#: devices.php:2025 pathmaker.php:304 pathmaker.php:470
 #: /home/runner/openDCIM/paths.php:221 paths.php:296
 #: /home/runner/openDCIM/paths.php:380 report_cabinets.php:187
 #: report_contact.php:486 report_cost.php:469 report_exception.php:165
 #: report_exception.php:235 report_network_map.php:636
 #: report_project_outage_simulator.php:346 report_projects.php:153
-#: workorder.php:156 zone_stats.php:305 classes/Device.class.php:2626
+#: workorder.php:156 zone_stats.php:305 classes/Device.class.php:2628
 #: classes/PowerDistribution.class.php:555
 msgid "Cabinet"
 msgstr "Armário"
 
 #: bulk_importer.php:234 cdu_templates.php:101 connections_spreadsheet.php:48
-#: device_manufacturers.php:177 device_templates.php:754
+#: device_manufacturers.php:177 device_templates.php:755
 #: report_vendor_model.php:44 report_vendor_model.php:217
 msgid "Manufacturer"
 msgstr "Fabricante"
 
-#: bulk_importer.php:245 cabaudit.php:510 cabinets.php:315 cabnavigator.php:50
+#: bulk_importer.php:245 cabaudit.php:510 cabinets.php:322 cabnavigator.php:50
 #: cdu_templates.php:113 connections_spreadsheet.php:50
-#: device_templates.php:766
+#: device_templates.php:767
 msgid "Model"
 msgstr "Modelo"
 
@@ -154,7 +154,7 @@ msgstr "Modelo"
 msgid "Department"
 msgstr "Departamento"
 
-#: bulk_importer.php:269 devices.php:991 /home/runner/openDCIM/devices.php:1970
+#: bulk_importer.php:269 devices.php:993 /home/runner/openDCIM/devices.php:1977
 #: report_aging.php:425 report_aging.php:460
 #: report_project_outage_simulator.php:354 report_warranty.php:439
 #: report_warranty.php:472 search_export.php:161
@@ -290,7 +290,7 @@ msgstr "Serviços de TIC"
 msgid "Cabinet Audit Report"
 msgstr "Relatório de Auditoria de Rack"
 
-#: cabaudit.php:53 /home/runner/openDCIM/devices.php:2490 report_aging.php:95
+#: cabaudit.php:53 /home/runner/openDCIM/devices.php:2503 report_aging.php:95
 #: report_asset.php:29 report_audit.php:321 report_audit.php:417
 #: report_audit_frequency.php:33 report_contact.php:42 report_cost.php:46
 #: report_department.php:36 report_diverse_power_exceptions.php:35
@@ -321,7 +321,7 @@ msgstr "Página"
 msgid "Cabinet Location"
 msgstr "Localização do armário"
 
-#: cabaudit.php:404 cabaudit.php:510 configuration.php:2754 devices.php:1883
+#: cabaudit.php:404 cabaudit.php:510 configuration.php:2759 devices.php:1890
 #: rackrequest.php:351 report_aging.php:425 report_aging.php:460
 #: report_asset.php:54 report_warranty.php:439 report_warranty.php:472
 #: sidebar.inc.php:18 workorder.php:156
@@ -336,7 +336,7 @@ msgstr "Num.Serial"
 msgid "AssetTag"
 msgstr "No. Patrimônio"
 
-#: cabaudit.php:404 connections_spreadsheet.php:58 devices.php:2054
+#: cabaudit.php:404 connections_spreadsheet.php:58 devices.php:2067
 #: rackrequest.php:471 report_asset.php:54 report_contact.php:486
 #: report_cost.php:469 report_diverse_power_exceptions.php:167
 #: report_exception.php:165 report_exception.php:235
@@ -386,139 +386,139 @@ msgstr "EtiquetaPainel"
 msgid "PanelPole"
 msgstr "Painel de Polos"
 
-#: cabinets.php:5 cabnavigator.php:5 /home/runner/openDCIM/rowview.php:5
+#: cabinets.php:7 cabnavigator.php:5 /home/runner/openDCIM/rowview.php:5
 msgid "Data Center Cabinet Inventory"
 msgstr "Invetário Racks do Datacenter"
 
-#: cabinets.php:79 /home/runner/openDCIM/cabrow.php:41 cdu_templates.php:48
+#: cabinets.php:81 /home/runner/openDCIM/cabrow.php:41 cdu_templates.php:48
 #: container.php:32 datacenter.php:51 device_manufacturers.php:58
-#: device_templates.php:261 device_templates.php:262 device_templates.php:265
-#: device_templates.php:268 device_templates.php:277 device_templates.php:278
-#: device_templates.php:281 device_templates.php:284 device_templates.php:288
-#: device_templates.php:289 device_templates.php:294 device_templates.php:295
-#: device_templates.php:298 device_templates.php:301 device_templates.php:305
+#: device_templates.php:260 device_templates.php:261 device_templates.php:264
+#: device_templates.php:267 device_templates.php:276 device_templates.php:277
+#: device_templates.php:280 device_templates.php:283 device_templates.php:287
+#: device_templates.php:288 device_templates.php:293 device_templates.php:294
+#: device_templates.php:297 device_templates.php:300 device_templates.php:304
 #: disposition.php:28 escalations.php:27 supplybin.php:36 timeperiods.php:27
 #: usermgr.php:66 /home/runner/openDCIM/zone.php:44
 msgid "Updated"
 msgstr "Atualizado"
 
-#: cabinets.php:248
+#: cabinets.php:255
 msgid "New Cabinet"
 msgstr "Novo Armário"
 
-#: cabinets.php:272 configuration.php:2329 report_sensors.php:24
+#: cabinets.php:279 configuration.php:2334 report_sensors.php:24
 #: report_supply_status.php:103 search_export.php:150 supplybin.php:159
 msgid "Location"
 msgstr "Localização"
 
-#: cabinets.php:276
+#: cabinets.php:283
 msgid "Assigned To"
 msgstr "Designado para"
 
-#: cabinets.php:278 scripts/ajax_tooltip.php:77
+#: cabinets.php:285 scripts/ajax_tooltip.php:77
 msgid "General Use"
 msgstr "Uso geral"
 
-#: cabinets.php:291 cabnavigator.php:58 report_network_map.php:642 zone.php:117
+#: cabinets.php:298 cabnavigator.php:58 report_network_map.php:642 zone.php:117
 msgid "Zone"
 msgstr "Zona"
 
-#: cabinets.php:295 report_network_map.php:637
+#: cabinets.php:302 report_network_map.php:637
 msgid "Cabinet Row"
 msgstr "Fileira de armários"
 
-#: cabinets.php:299
+#: cabinets.php:306
 msgid "Cabinet Height"
 msgstr "Altura do Armário"
 
-#: cabinets.php:303
+#: cabinets.php:310
 msgid "U1 Position"
 msgstr "Posição U1"
 
-#: cabinets.php:306 configuration.php:2281 dc_stats.php:321 dc_stats.php:329
+#: cabinets.php:313 configuration.php:2286 dc_stats.php:321 dc_stats.php:329
 #: mapmaker.php:172 zone_stats.php:309 zone_stats.php:317
 msgid "Bottom"
 msgstr "Fundo"
 
-#: cabinets.php:306 configuration.php:2282 dc_stats.php:319 dc_stats.php:327
+#: cabinets.php:313 configuration.php:2287 dc_stats.php:319 dc_stats.php:327
 #: mapmaker.php:170 zone_stats.php:307 zone_stats.php:315
 msgid "Top"
 msgstr "Topo"
 
-#: cabinets.php:306
+#: cabinets.php:313
 msgid "Default"
 msgstr "Padrao"
 
-#: cabinets.php:319 cabnavigator.php:301
+#: cabinets.php:326 cabnavigator.php:301
 msgid "Key/Lock Information"
 msgstr "Informação sobre a Tranca ou Chave"
 
-#: cabinets.php:323
+#: cabinets.php:330
 msgid "Maximum"
 msgstr "Máximo"
 
-#: cabinets.php:327
+#: cabinets.php:334
 msgid "Maximum Weight"
 msgstr "Peso Máximo"
 
-#: cabinets.php:331
+#: cabinets.php:338
 msgid "Date of Installation"
 msgstr "Data de Instalação"
 
-#: cabinets.php:335 cabnavigator.php:66 devices.php:1990 search_export.php:159
+#: cabinets.php:342 cabnavigator.php:66 devices.php:1997 search_export.php:159
 #: search_export_storage_room.php:73
 msgid "Tags"
 msgstr "Tags"
 
-#: cabinets.php:341 conflicts.php:608 connections_spreadsheet.php:23
-#: device_templates.php:921 devices.php:1218 devices.php:2002 devices.php:2528
-#: devices.php:2594 devices.php:2649 pathmaker.php:393 report_tags.php:37
+#: cabinets.php:348 conflicts.php:608 connections_spreadsheet.php:23
+#: device_templates.php:922 devices.php:1225 devices.php:2009 devices.php:2541
+#: devices.php:2607 devices.php:2662 pathmaker.php:393 report_tags.php:37
 #: sidebar.inc.php:26
 msgid "Notes"
 msgstr "Notas"
 
-#: cabinets.php:347 /home/runner/openDCIM/cabrow.php:196 cdu_templates.php:236
-#: configuration.php:3057 container.php:306 datacenter.php:352
-#: departments.php:218 device_manufacturers.php:203 devices.php:2706
+#: cabinets.php:360 /home/runner/openDCIM/cabrow.php:196 cdu_templates.php:236
+#: configuration.php:3062 container.php:306 datacenter.php:352
+#: departments.php:218 device_manufacturers.php:203 devices.php:2719
 #: disposition.php:115 escalations.php:86 power_panel.php:345
 #: project_mgr.php:174 report_logging.php:73 timeperiods.php:86 usermgr.php:337
 #: /home/runner/openDCIM/zone.php:180
 msgid "Update"
 msgstr "Atualizar"
 
-#: cabinets.php:348 /home/runner/openDCIM/cabrow.php:197 container.php:307
+#: cabinets.php:361 /home/runner/openDCIM/cabrow.php:197 container.php:307
 #: datacenter.php:358 datacenter.php:373 departments.php:218
-#: device_manufacturers.php:204 devices.php:2715 escalations.php:87
+#: device_manufacturers.php:204 devices.php:2728 escalations.php:87
 #: power_panel.php:346 project_mgr.php:174 report_logging.php:70
 #: timeperiods.php:87 /home/runner/openDCIM/zone.php:181
 msgid "Delete"
 msgstr "Remover"
 
-#: cabinets.php:349 cabnavigator.php:397
+#: cabinets.php:362 cabnavigator.php:397
 msgid "Audit Report"
 msgstr "Relatório de auditoria"
 
-#: cabinets.php:350 cabnavigator.php:398 power_panel.php:347
+#: cabinets.php:363 cabnavigator.php:398 power_panel.php:347
 msgid "Map Coordinates"
 msgstr "Coordenadas do Mapa"
 
-#: cabinets.php:352 /home/runner/openDCIM/cabrow.php:192 cdu_templates.php:238
+#: cabinets.php:365 /home/runner/openDCIM/cabrow.php:192 cdu_templates.php:238
 #: container.php:309 datacenter.php:354 departments.php:220
-#: device_manufacturers.php:206 device_templates.php:396
-#: device_templates.php:929 devices.php:2710 disposition.php:117
+#: device_manufacturers.php:206 device_templates.php:397
+#: device_templates.php:936 devices.php:2723 disposition.php:117
 #: escalations.php:89 power_panel.php:349 project_mgr.php:176
 #: rackrequest.php:486 report_logging.php:67 supplybin.php:165
 #: timeperiods.php:89 usermgr.php:339 /home/runner/openDCIM/zone.php:175
 msgid "Create"
 msgstr "Criar"
 
-#: cabinets.php:360 devices.php:2732 devices.php:2734
+#: cabinets.php:373 devices.php:2745 devices.php:2747
 msgid "Return to Navigator"
 msgstr "Retornar ao navegador"
 
-#: cabinets.php:362 /home/runner/openDCIM/cabrow.php:204 cdu_templates.php:245
-#: configuration.php:3062 container.php:320 datacenter.php:378
-#: departments.php:229 device_manufacturers.php:218 device_templates.php:1134
+#: cabinets.php:375 /home/runner/openDCIM/cabrow.php:204 cdu_templates.php:245
+#: configuration.php:3067 container.php:320 datacenter.php:378
+#: departments.php:229 device_manufacturers.php:218 device_templates.php:1141
 #: disposition.php:121 escalations.php:96 image_management.php:163
 #: pathmaker.php:523 /home/runner/openDCIM/paths.php:617 power_panel.php:438
 #: project_mgr.php:185 rackrequest.php:494 reports.php:118
@@ -527,11 +527,11 @@ msgstr "Retornar ao navegador"
 msgid "Return to Main Menu"
 msgstr "Retornar ao Menu Principal"
 
-#: cabinets.php:368 cabnavigator.php:682
+#: cabinets.php:381 cabnavigator.php:682
 msgid "Cabinet delete confirmation"
 msgstr "Confirmação de Remoção de Rack"
 
-#: cabinets.php:369
+#: cabinets.php:382
 msgid ""
 "Are you sure that you want to delete this cabinet and all the devices in it?"
 "<br><br><b>THERE IS NO UNDO</b>"
@@ -539,19 +539,19 @@ msgstr ""
 "Você tem certeza que deseja remover este armário e todos os equipamentos "
 "alocados nele?<br><br><b>ESTA AÇÃO NÃO PODE SER DESFEITA</b>"
 
-#: cabinets.php:384 /home/runner/openDCIM/cabrow.php:122 container.php:169
-#: datacenter.php:182 devices.php:1623 devices.php:1776 power_panel.php:451
+#: cabinets.php:397 /home/runner/openDCIM/cabrow.php:122 container.php:169
+#: datacenter.php:182 devices.php:1630 devices.php:1783 power_panel.php:451
 #: project_mgr.php:103 report_exception.php:261 zone.php:245
 msgid "Yes"
 msgstr "Sim"
 
-#: cabinets.php:395 /home/runner/openDCIM/cabrow.php:127 container.php:174
-#: datacenter.php:194 devices.php:1627 devices.php:1782 power_panel.php:463
+#: cabinets.php:408 /home/runner/openDCIM/cabrow.php:127 container.php:174
+#: datacenter.php:194 devices.php:1634 devices.php:1789 power_panel.php:463
 #: project_mgr.php:114 report_exception.php:263 zone.php:250
 msgid "No"
 msgstr "Não"
 
-#: cabnavigator.php:52 devices.php:1907
+#: cabnavigator.php:52 devices.php:1914
 msgid "Install Date"
 msgstr "Data de Instalação"
 
@@ -599,7 +599,7 @@ msgid "Space"
 msgstr "Espaço"
 
 #: cabnavigator.php:271 dc_dashboard.php:85 dc_stats.php:298
-#: device_templates.php:774 devices.php:2079 zone_stats.php:287
+#: device_templates.php:775 devices.php:2092 zone_stats.php:287
 #: scripts/ajax_tooltip.php:155
 msgid "Weight"
 msgstr "Peso"
@@ -648,11 +648,11 @@ msgstr "Sensores de Ambiente"
 msgid "Add Sensor"
 msgstr "Adicionar Sensor"
 
-#: cabnavigator.php:395 devices.php:2708
+#: cabnavigator.php:395 devices.php:2721
 msgid "Certify Audit"
 msgstr "Certificar auditoria"
 
-#: cabnavigator.php:396 devices.php:2411
+#: cabnavigator.php:396 devices.php:2424
 msgid "Add Device"
 msgstr "Adicionar Equipamento"
 
@@ -751,61 +751,61 @@ msgstr "Zona do Data center"
 msgid "Data Center Cabinet Distribution Unit Templates"
 msgstr "Modelos de CDU para datacenter"
 
-#: cdu_templates.php:87 device_templates.php:742 search_export.php:158
+#: cdu_templates.php:87 device_templates.php:743 search_export.php:158
 #: search_export_storage_room.php:72
 msgid "Template"
 msgstr "Modelo"
 
-#: cdu_templates.php:89 device_templates.php:744
+#: cdu_templates.php:89 device_templates.php:745
 msgid "New Template"
 msgstr "Novo modelo"
 
-#: cdu_templates.php:117 device_templates.php:987
+#: cdu_templates.php:117 device_templates.php:994
 msgid "Managed"
 msgstr "Gerenciado"
 
-#: cdu_templates.php:123 devices.php:2330
+#: cdu_templates.php:123 devices.php:2343
 msgid "Automatic Transfer Switch"
 msgstr "Quadro de transferência automatica"
 
-#: cdu_templates.php:129 configuration.php:2498 device_templates.php:802
-#: devices.php:2164
+#: cdu_templates.php:129 configuration.php:2503 device_templates.php:803
+#: devices.php:2177
 msgid "SNMP Version"
 msgstr "Versão do SNMP"
 
-#: cdu_templates.php:142 device_templates.php:993
+#: cdu_templates.php:142 device_templates.php:1000
 msgid "Firmware Version OID"
 msgstr "OID da versão do firmware"
 
-#: cdu_templates.php:146 device_templates.php:997
+#: cdu_templates.php:146 device_templates.php:1004
 msgid "Outlet Factory Name"
 msgstr "Outlet Factory Name"
 
 #: cdu_templates.php:146 cdu_templates.php:150 cdu_templates.php:154
-#: cdu_templates.php:158 device_templates.php:997 device_templates.php:1001
-#: device_templates.php:1005 device_templates.php:1009
+#: cdu_templates.php:158 device_templates.php:1004 device_templates.php:1008
+#: device_templates.php:1012 device_templates.php:1016
 msgid "OID"
 msgstr "OID"
 
-#: cdu_templates.php:150 device_templates.php:1001
+#: cdu_templates.php:150 device_templates.php:1008
 #, fuzzy
 msgid "Outlet User Description"
 msgstr "Descrição"
 
-#: cdu_templates.php:154 device_templates.php:1005
+#: cdu_templates.php:154 device_templates.php:1012
 #, fuzzy
 msgid "Outlet Count"
 msgstr "Total de DCs"
 
-#: cdu_templates.php:158 device_templates.php:1009
+#: cdu_templates.php:158 device_templates.php:1016
 msgid "Outlet State (On/Off)"
 msgstr "Outlet State (On/Off)"
 
-#: cdu_templates.php:162 device_templates.php:1013
+#: cdu_templates.php:162 device_templates.php:1020
 msgid "Outlet State (On)"
 msgstr "Outlet State (On)"
 
-#: cdu_templates.php:166 device_templates.php:1017
+#: cdu_templates.php:166 device_templates.php:1024
 msgid "Multiplier"
 msgstr "Multiplicador"
 
@@ -821,23 +821,23 @@ msgstr "OID2"
 msgid "OID3"
 msgstr "OID3"
 
-#: cdu_templates.php:202 device_templates.php:1064
+#: cdu_templates.php:202 device_templates.php:1071
 msgid "ATS Status OID"
 msgstr "OID do estado do QTA"
 
-#: cdu_templates.php:206 device_templates.php:1068
+#: cdu_templates.php:206 device_templates.php:1075
 msgid "ATS Desired Result"
 msgstr "Resultado esperado da ATS"
 
-#: cdu_templates.php:210 device_templates.php:1041
+#: cdu_templates.php:210 device_templates.php:1048
 msgid "Processing Scheme"
 msgstr "Esquema de processamento"
 
-#: cdu_templates.php:222 device_templates.php:1052 devices.php:2526
+#: cdu_templates.php:222 device_templates.php:1059 devices.php:2539
 msgid "Voltage"
 msgstr "Tensão"
 
-#: cdu_templates.php:226 device_templates.php:1056
+#: cdu_templates.php:226 device_templates.php:1063
 msgid "Amperage"
 msgstr "Corrente"
 
@@ -854,7 +854,7 @@ msgid "Current selection"
 msgstr "Seleção corrente"
 
 #: configuration.php:846 configuration.php:884 container.php:118
-#: datacenter.php:143 device_templates.php:413 rackrequest.php:334
+#: datacenter.php:143 device_templates.php:414 rackrequest.php:334
 #: rackrequest.php:450
 msgid "Select"
 msgstr "Selecionar"
@@ -875,7 +875,7 @@ msgstr "Substituir"
 
 #: configuration.php:981 configuration.php:1347 configuration.php:1558
 #: configuration.php:1585 configuration.php:1672 configuration.php:1700
-#: device_templates.php:473
+#: device_templates.php:474
 msgid "Cancel"
 msgstr "Cancelar"
 
@@ -974,7 +974,7 @@ msgstr "Dicas"
 msgid "Cabling"
 msgstr "Cabeamento"
 
-#: configuration.php:2006 configuration.php:2750
+#: configuration.php:2006 configuration.php:2755
 msgid "Custom Device Attributes"
 msgstr "Atributos customizados do equipamento "
 
@@ -1029,861 +1029,866 @@ msgid "Relative path for Local/Custom Reports"
 msgstr "Relative path for Local/Custom Reports"
 
 #: configuration.php:2048
+#, fuzzy
+msgid "Relative path for images embedded in Notes"
+msgstr "Relative path for Drawings"
+
+#: configuration.php:2053
 msgid "Time and Measurements"
 msgstr "Tempo e medidas"
 
-#: configuration.php:2051
+#: configuration.php:2056
 msgid "Time Zone"
 msgstr "Fuso Horário"
 
-#: configuration.php:2056
+#: configuration.php:2061
 msgid "Log Retention (Days)"
 msgstr "Retenção dos Logs (Dias)"
 
-#: configuration.php:2060 devices.php:1902 rackrequest.php:372
+#: configuration.php:2065 devices.php:1909 rackrequest.php:372
 msgid "Manufacture Date"
 msgstr "Data de Fabricação"
 
-#: configuration.php:2062 configuration.php:2070
+#: configuration.php:2067 configuration.php:2075
 msgid "Blank"
 msgstr "Em Branco"
 
-#: configuration.php:2063 configuration.php:2071 report_surplus.php:31
+#: configuration.php:2068 configuration.php:2076 report_surplus.php:31
 msgid "Now"
 msgstr "Agora"
 
-#: configuration.php:2068
+#: configuration.php:2073
 msgid "Warranty Date"
 msgstr "Data de Garantia"
 
-#: configuration.php:2076
+#: configuration.php:2081
 msgid "Measurement Units"
 msgstr "Unidades de Medida"
 
-#: configuration.php:2078
+#: configuration.php:2083
 msgid "English"
 msgstr "Inglês"
 
-#: configuration.php:2079
+#: configuration.php:2084
 msgid "Metric"
 msgstr "Métrica"
 
-#: configuration.php:2084
+#: configuration.php:2089
 msgid "Page Size"
 msgstr "Tamanho da Página"
 
-#: configuration.php:2086
+#: configuration.php:2091
 msgid "A4"
 msgstr "A4"
 
-#: configuration.php:2087
+#: configuration.php:2092
 msgid "A3"
 msgstr "A3"
 
-#: configuration.php:2088
+#: configuration.php:2093
 msgid "Letter"
 msgstr "Carta"
 
-#: configuration.php:2089
+#: configuration.php:2094
 msgid "Legal"
 msgstr "Legal"
 
-#: configuration.php:2094 departments.php:235
+#: configuration.php:2099 departments.php:235
 msgid "Users"
 msgstr "Usuários"
 
-#: configuration.php:2097
+#: configuration.php:2102
 msgid "Department Types"
 msgstr "Tipos de Departamentos"
 
-#: configuration.php:2101
+#: configuration.php:2106
 msgid "User Lookup URL"
 msgstr "URL de Busca de Usuário"
 
-#: configuration.php:2105
+#: configuration.php:2110
 msgid "Block Undefined Users"
 msgstr "Bloquear Usuários Indefinido"
 
-#: configuration.php:2107 configuration.php:2181 configuration.php:2192
-#: configuration.php:2203 configuration.php:2211 configuration.php:2312
-#: configuration.php:2320 configuration.php:2372 configuration.php:2380
-#: configuration.php:2446 configuration.php:2454 configuration.php:2587
-#: configuration.php:2600 configuration.php:2615 configuration.php:2727
-#: configuration.php:2920 configuration.php:2941 usermgr.php:331
+#: configuration.php:2112 configuration.php:2186 configuration.php:2197
+#: configuration.php:2208 configuration.php:2216 configuration.php:2317
+#: configuration.php:2325 configuration.php:2377 configuration.php:2385
+#: configuration.php:2451 configuration.php:2459 configuration.php:2592
+#: configuration.php:2605 configuration.php:2620 configuration.php:2732
+#: configuration.php:2925 configuration.php:2946 usermgr.php:331
 msgid "Disabled"
 msgstr "Desativado"
 
-#: configuration.php:2108 configuration.php:2182 configuration.php:2193
-#: configuration.php:2204 configuration.php:2212 configuration.php:2313
-#: configuration.php:2321 configuration.php:2373 configuration.php:2381
-#: configuration.php:2447 configuration.php:2455 configuration.php:2588
-#: configuration.php:2601 configuration.php:2921 configuration.php:2942
+#: configuration.php:2113 configuration.php:2187 configuration.php:2198
+#: configuration.php:2209 configuration.php:2217 configuration.php:2318
+#: configuration.php:2326 configuration.php:2378 configuration.php:2386
+#: configuration.php:2452 configuration.php:2460 configuration.php:2593
+#: configuration.php:2606 configuration.php:2926 configuration.php:2947
 msgid "Enabled"
 msgstr "Ativo"
 
-#: configuration.php:2113
+#: configuration.php:2118
 msgid "Rack Usage"
 msgstr "Utilização do Rack"
 
-#: configuration.php:2116
+#: configuration.php:2121
 msgid "Space Critical"
 msgstr "Espaço Crítico"
 
-#: configuration.php:2119
+#: configuration.php:2124
 msgid "Temperature Critical"
 msgstr "Temperatura Critica"
 
-#: configuration.php:2123
+#: configuration.php:2128
 msgid "Space Warning"
 msgstr "Alerta de Espaço"
 
-#: configuration.php:2126
+#: configuration.php:2131
 msgid "Temperature Warning"
 msgstr "Alerta de Temperatura"
 
-#: configuration.php:2130
+#: configuration.php:2135
 msgid "Weight Critical"
 msgstr "Alerta de Peso"
 
-#: configuration.php:2133
+#: configuration.php:2138
 msgid "High Humidity Critical"
 msgstr "Umidade Elevada"
 
-#: configuration.php:2137
+#: configuration.php:2142
 msgid "Weight Warning"
 msgstr "Alerta de Peso"
 
-#: configuration.php:2140
+#: configuration.php:2145
 msgid "Low Humidity Critical"
 msgstr "Alerta de Umidade Baixa"
 
-#: configuration.php:2144
+#: configuration.php:2149
 msgid "Power Critical"
 msgstr "Alerta de Energia"
 
-#: configuration.php:2147
+#: configuration.php:2152
 msgid "High Humidity Caution"
 msgstr "Atenção - Umidade Elevada"
 
-#: configuration.php:2151
+#: configuration.php:2156
 msgid "Power Warning"
 msgstr "Alerta de Energia"
 
-#: configuration.php:2154
+#: configuration.php:2159
 msgid "Low Humidity Caution"
 msgstr "Atenção - Baixa Umidade "
 
-#: configuration.php:2158
+#: configuration.php:2163
 msgid "RCI (Rack Cooling Index) High"
 msgstr "RCI (Rack Cooling Index) Alto"
 
-#: configuration.php:2161
+#: configuration.php:2166
 msgid "RCI (Rack Cooling Index) Low"
 msgstr "RCI (Rack Cooling Index) Baixo"
 
-#: configuration.php:2165
+#: configuration.php:2170
 msgid "Expirations"
 msgstr "Expirações"
 
-#: configuration.php:2168
+#: configuration.php:2173
 msgid "Unseen Virtual Machines (Days)"
 msgstr "Unseen Virtual Machines (Days)"
 
-#: configuration.php:2171
+#: configuration.php:2176
 msgid "Uninstalled Reservations (Days)"
 msgstr "Uninstalled Reservations (Days)"
 
-#: configuration.php:2179
+#: configuration.php:2184
 msgid "Work Order Builder"
 msgstr "Criador de Ordem de trabalho"
 
-#: configuration.php:2187
+#: configuration.php:2192
 msgid "Site Level Security Options"
 msgstr "Opções de Segurança à Nível de Site"
 
-#: configuration.php:2190
+#: configuration.php:2195
 msgid "Filter Cabinet List"
 msgstr "Filtro de Lista de Racks"
 
-#: configuration.php:2198 configuration.php:2201
+#: configuration.php:2203 configuration.php:2206
 msgid "Rack Requests"
 msgstr "Requisições de Rack"
 
-#: configuration.php:2209
+#: configuration.php:2214
 #, fuzzy
 msgid "Rack Requests Actions"
 msgstr "Requisições de Rack"
 
-#: configuration.php:2217
+#: configuration.php:2222
 msgid "Mail Subject"
 msgstr "Assunto do Email"
 
-#: configuration.php:2221
+#: configuration.php:2226
 msgid "Warning (Hours)"
 msgstr "Validade (Horas)"
 
-#: configuration.php:2225
+#: configuration.php:2230
 msgid "Critical (Hours)"
 msgstr "Criticidade (Horas)"
 
-#: configuration.php:2246
+#: configuration.php:2251
 msgid "Racks & Maps"
 msgstr "Racks e Mapas"
 
-#: configuration.php:2249
+#: configuration.php:2254
 msgid "Critical Color"
 msgstr "Cor Crítica"
 
-#: configuration.php:2255
+#: configuration.php:2260
 msgid "Caution Color"
 msgstr "Cor de Atenção"
 
-#: configuration.php:2261
+#: configuration.php:2266
 msgid "Good Color"
 msgstr "Cor Normal"
 
-#: configuration.php:2273
+#: configuration.php:2278
 msgid "Unused Spaces"
 msgstr "Espaço Livre"
 
-#: configuration.php:2279
+#: configuration.php:2284
 msgid "Default U1 Position"
 msgstr "Posição U1 Padrão"
 
-#: configuration.php:2286 departments.php:235
+#: configuration.php:2291 departments.php:235
 msgid "Devices"
 msgstr "Equipamentos"
 
-#: configuration.php:2289
+#: configuration.php:2294
 msgid "Device Labels"
 msgstr "Etiquetas de Equipamento"
 
-#: configuration.php:2291
+#: configuration.php:2296
 msgid "Uppercase"
 msgstr "Caixa Alta"
 
-#: configuration.php:2292
+#: configuration.php:2297
 msgid "Lowercase"
 msgstr "Caixa Baixa"
 
-#: configuration.php:2293
+#: configuration.php:2298
 msgid "Initial caps"
 msgstr "Capacidade inicial"
 
-#: configuration.php:2294
+#: configuration.php:2299
 msgid "Don't touch my labels"
 msgstr "Não mexa nas minhas etiquetas"
 
-#: configuration.php:2299
+#: configuration.php:2304
 msgid "Device Lists"
 msgstr "Classe do Equipamento"
 
-#: configuration.php:2301
+#: configuration.php:2306
 msgid "Just Devices"
 msgstr "Apenas Equipamentos"
 
-#: configuration.php:2302
+#: configuration.php:2307
 msgid "Show Datacenter and Cabinet"
 msgstr "Mostrar Datacenter e Rack"
 
-#: configuration.php:2307 departments.php:235 rowview.php:92
+#: configuration.php:2312 departments.php:235 rowview.php:92
 msgid "Cabinets"
 msgstr "Armários"
 
-#: configuration.php:2310
+#: configuration.php:2315
 msgid "Draw Cabinet Outlines"
 msgstr "Draw Cabinet Outlines"
 
-#: configuration.php:2318
+#: configuration.php:2323
 msgid "Add Cabinet Labels"
 msgstr "Adiciona Nome do Rack"
 
-#: configuration.php:2326
+#: configuration.php:2331
 msgid "Which Cabinet Label?"
 msgstr "Which Cabinet Label?"
 
-#: configuration.php:2330
+#: configuration.php:2335
 msgid "Owner Name"
 msgstr "Owner Name"
 
-#: configuration.php:2331
+#: configuration.php:2336
 msgid "Key Lock Information"
 msgstr "Key Lock Information"
 
-#: configuration.php:2332
+#: configuration.php:2337
 msgid "Model No"
 msgstr "Model No"
 
-#: configuration.php:2338
+#: configuration.php:2343
 msgid "Site"
 msgstr "Site"
 
-#: configuration.php:2341
+#: configuration.php:2346
 msgid "Header Color"
 msgstr "Cor de Cabeçalho"
 
-#: configuration.php:2347
+#: configuration.php:2352
 msgid "Body Color"
 msgstr "Cor do Corpo"
 
-#: configuration.php:2353
+#: configuration.php:2358
 msgid "Link Color"
 msgstr "Cor de Link"
 
-#: configuration.php:2359
+#: configuration.php:2364
 msgid "Viewed Link Color"
 msgstr "Cor de Link Visitado"
 
-#: configuration.php:2367
+#: configuration.php:2372
 #, fuzzy
 msgid "GDPR Enforcement"
 msgstr "Forçar"
 
-#: configuration.php:2370
+#: configuration.php:2375
 msgid "GDPR Enforcement of Country Isolation"
 msgstr ""
 
-#: configuration.php:2378
+#: configuration.php:2383
 msgid "GPDR PII Privacy"
 msgstr ""
 
-#: configuration.php:2386
+#: configuration.php:2391
 #, fuzzy
 msgid "Default Country for Users"
 msgstr "Cor Padrão"
 
-#: configuration.php:2396
+#: configuration.php:2401
 #, fuzzy
 msgid "SMTP Options"
 msgstr "Opções SNMP"
 
-#: configuration.php:2400
+#: configuration.php:2405
 msgid "SMTP Server"
 msgstr "Servidor SMTP"
 
-#: configuration.php:2404
+#: configuration.php:2409
 msgid "SMTP Port"
 msgstr "Porta SMTP"
 
-#: configuration.php:2408
+#: configuration.php:2413
 msgid "SMTP Helo"
 msgstr "Helo SMTP"
 
-#: configuration.php:2412
+#: configuration.php:2417
 msgid "SMTP Username"
 msgstr "Usuário SMTP"
 
-#: configuration.php:2416
+#: configuration.php:2421
 msgid "SMTP Password"
 msgstr "Senha SMTP"
 
-#: configuration.php:2420
+#: configuration.php:2425
 msgid "Mail To"
 msgstr "E-mail para"
 
-#: configuration.php:2424
+#: configuration.php:2429
 msgid "Mail From"
 msgstr "E-mail de"
 
-#: configuration.php:2428
+#: configuration.php:2433
 msgid "Facility Manager"
 msgstr "Gerenciador do Prédio"
 
-#: configuration.php:2432
+#: configuration.php:2437
 msgid "Facility Manager Email"
 msgstr "Email do Gerenciador de facilidades"
 
-#: configuration.php:2437
+#: configuration.php:2442
 msgid "Test Settings"
 msgstr "Configurações de Teste"
 
-#: configuration.php:2444
+#: configuration.php:2449
 msgid "Email Alerts on Power Poll"
 msgstr "Email Alerts on Power Poll"
 
-#: configuration.php:2452
+#: configuration.php:2457
 msgid "Email Alerts on Sensor Poll"
 msgstr "Email Alerts on Sensor Poll"
 
-#: configuration.php:2467 report_cost.php:397 report_cost.php:400
+#: configuration.php:2472 report_cost.php:397 report_cost.php:400
 msgid "Annual Cost Per Rack Unit (Year)"
 msgstr "Custo Anual por Unidade de Rack (Ano)"
 
-#: configuration.php:2471
+#: configuration.php:2476
 msgid "Cost Per KwHr"
 msgstr "Custos por kW/h"
 
-#: configuration.php:2475
+#: configuration.php:2480
 msgid "Logo file for headers"
 msgstr "Cabeçalho de Arquivos de Logo"
 
-#: configuration.php:2479
+#: configuration.php:2484
 msgid "Font"
 msgstr "Fonte"
 
-#: configuration.php:2483
+#: configuration.php:2488
 msgid "New Installs Period"
 msgstr "Período de Novas Instalações"
 
-#: configuration.php:2487
+#: configuration.php:2492
 msgid "Base URL for install"
 msgstr "URL Base para Instalar"
 
-#: configuration.php:2491
+#: configuration.php:2496
 msgid "SNMP Options"
 msgstr "Opções SNMP"
 
-#: configuration.php:2494
+#: configuration.php:2499
 msgid "Default SNMP Community"
 msgstr "Comunidade SNMP Padrão"
 
-#: configuration.php:2508 devices.php:2181
+#: configuration.php:2513 devices.php:2194
 msgid "SNMPv3 Security Level"
 msgstr "Nível de Segurança SNMPv3"
 
-#: configuration.php:2518 devices.php:2194
+#: configuration.php:2523 devices.php:2207
 msgid "SNMPv3 AuthProtocol"
 msgstr "Protocolo de autenticação SNMPv3"
 
-#: configuration.php:2527 devices.php:2207
+#: configuration.php:2532 devices.php:2220
 msgid "SNMPv3 Passphrase"
 msgstr "Senha SNMPv3"
 
-#: configuration.php:2531 devices.php:2211
+#: configuration.php:2536 devices.php:2224
 msgid "SNMPv3 PrivProtocol"
 msgstr "SNMPv3 PrivProtocol"
 
-#: configuration.php:2542 devices.php:2227
+#: configuration.php:2547 devices.php:2240
 msgid "SNMPv3 PrivPassphrase"
 msgstr "SNMPv3 PrivPassphrase"
 
-#: configuration.php:2546
+#: configuration.php:2551
 msgid "Capacity Reporting"
 msgstr "Relatório de Capacidade"
 
-#: configuration.php:2549
+#: configuration.php:2554
 msgid "Switches"
 msgstr "Switches"
 
-#: configuration.php:2552
+#: configuration.php:2557
 msgid "OptIn"
 msgstr "OptIn"
 
-#: configuration.php:2553
+#: configuration.php:2558
 msgid "OptOut"
 msgstr "OptOut"
 
-#: configuration.php:2558
+#: configuration.php:2563
 msgid "Switch Capacity Threshold"
 msgstr "Limiar de Capacidade do Switch"
 
-#: configuration.php:2562
+#: configuration.php:2567
 msgid "Utilities"
 msgstr "Utilitários"
 
-#: configuration.php:2565
+#: configuration.php:2570
 msgid "snmpget"
 msgstr "snmpget"
 
-#: configuration.php:2569
+#: configuration.php:2574
 msgid "snmpwalk"
 msgstr "snmpwalk"
 
-#: configuration.php:2573
+#: configuration.php:2578
 msgid "cut"
 msgstr "cortar"
 
-#: configuration.php:2577
+#: configuration.php:2582
 msgid "dot"
 msgstr "dot"
 
-#: configuration.php:2585
+#: configuration.php:2590
 msgid "Cabinet ToolTips"
 msgstr "Rack ToolTips"
 
-#: configuration.php:2598
+#: configuration.php:2603
 msgid "CDU ToolTips"
 msgstr "ToolTips CDU"
 
-#: configuration.php:2610
+#: configuration.php:2615
 msgid "Media Types"
 msgstr "Tipos de Mídia"
 
-#: configuration.php:2613
+#: configuration.php:2618
 msgid "Media Type Matching"
 msgstr "Casamento de Tipo de Mídia"
 
-#: configuration.php:2616 configuration.php:2728
+#: configuration.php:2621 configuration.php:2733
 msgid "Enforce"
 msgstr "Forçar"
 
-#: configuration.php:2626 devices.php:2596 devices.php:2649
+#: configuration.php:2631 devices.php:2609 devices.php:2662
 msgid "Media Type"
 msgstr "Tipo de Mídia"
 
-#: configuration.php:2627
+#: configuration.php:2632
 msgid "Default Color"
 msgstr "Cor Padrão"
 
-#: configuration.php:2631 configuration.php:2645 configuration.php:2658
-#: configuration.php:2670 configuration.php:2682 configuration.php:2694
-#: configuration.php:2706 configuration.php:2718 configuration.php:2762
-#: configuration.php:2779
+#: configuration.php:2636 configuration.php:2650 configuration.php:2663
+#: configuration.php:2675 configuration.php:2687 configuration.php:2699
+#: configuration.php:2711 configuration.php:2723 configuration.php:2767
+#: configuration.php:2784
 msgid "Add new row"
 msgstr "Adicionar Nova Fileira"
 
-#: configuration.php:2636
+#: configuration.php:2641
 msgid "Cable Colors"
 msgstr "Cores dos Cabos"
 
-#: configuration.php:2640 connections_spreadsheet.php:25
+#: configuration.php:2645 connections_spreadsheet.php:25
 msgid "Color"
 msgstr "Cor"
 
-#: configuration.php:2641
+#: configuration.php:2646
 msgid "Default Note"
 msgstr "Nota Padrão"
 
-#: configuration.php:2650
+#: configuration.php:2655
 msgid "Media Protocols"
 msgstr ""
 
-#: configuration.php:2654
+#: configuration.php:2659
 #, fuzzy
 msgid "Protocol Name"
 msgstr "Nome da porta"
 
-#: configuration.php:2662
+#: configuration.php:2667
 #, fuzzy
 msgid "Media Connectors"
 msgstr "Conexão traseira"
 
-#: configuration.php:2666 configuration.php:2690 devices.php:2525
+#: configuration.php:2671 configuration.php:2695 devices.php:2538
 #, fuzzy
 msgid "Connector Type"
 msgstr "Conexões"
 
-#: configuration.php:2674
+#: configuration.php:2679
 #, fuzzy
 msgid "Media Data Rates"
 msgstr "Editar Data Centers"
 
-#: configuration.php:2678
+#: configuration.php:2683
 #, fuzzy
 msgid "Data Rate"
 msgstr "Data center"
 
-#: configuration.php:2686
+#: configuration.php:2691
 #, fuzzy
 msgid "Power Connectors"
 msgstr "Conexões de energia"
 
-#: configuration.php:2698
+#: configuration.php:2703
 #, fuzzy
 msgid "Power Voltages"
 msgstr "Tensão do Painel"
 
-#: configuration.php:2702
+#: configuration.php:2707
 #, fuzzy
 msgid "Voltage Value"
 msgstr "Tensão"
 
-#: configuration.php:2710
+#: configuration.php:2715
 #, fuzzy
 msgid "Power Phases"
 msgstr "Painel de energia"
 
-#: configuration.php:2714
+#: configuration.php:2719
 #, fuzzy
 msgid "Phase Name"
 msgstr "Nome do painel"
 
-#: configuration.php:2722
+#: configuration.php:2727
 msgid "Connection Filtering"
 msgstr "Filtro de Conexões"
 
-#: configuration.php:2725
+#: configuration.php:2730
 msgid "Patch panel rear connection filtering"
 msgstr "Filtro de conexões traseiras do patch panel"
 
-#: configuration.php:2733
+#: configuration.php:2738
 msgid "Connection Pathing"
 msgstr "Caminho de Conexão"
 
-#: configuration.php:2736
+#: configuration.php:2741
 msgid "Cabinet Weight"
 msgstr "Peso do Rack"
 
-#: configuration.php:2740
+#: configuration.php:2745
 msgid "Weight for rear connections between panels"
 msgstr "Peso para conexões traseiras entre painéis"
 
-#: configuration.php:2744
+#: configuration.php:2749
 msgid "Weight for patches in the same row"
 msgstr "Peso para os painéis da linha"
 
-#: configuration.php:2755
+#: configuration.php:2760
 msgid "Type"
 msgstr "Tipo"
 
-#: configuration.php:2756
+#: configuration.php:2761
 msgid "Required"
 msgstr "Obrigatório"
 
-#: configuration.php:2757
+#: configuration.php:2762
 msgid "Apply to<br>All Devices"
 msgstr "Aplicar a<br>Todos os Equipamentos"
 
-#: configuration.php:2758
+#: configuration.php:2763
 msgid "Default Value"
 msgstr "Valor Padrão"
 
-#: configuration.php:2770 search_export.php:164
+#: configuration.php:2775 search_export.php:164
 #, fuzzy
 msgid "Device Status"
 msgstr "Estado do Dispositivo"
 
-#: configuration.php:2785
+#: configuration.php:2790
 #, fuzzy
 msgid "Authentication Attribute Mapping"
 msgstr "Configuração de Autorização e Autenticação LDAP"
 
-#: configuration.php:2788
+#: configuration.php:2793
 msgid "FirstName"
 msgstr "Primeiro Nome"
 
-#: configuration.php:2792 usermgr.php:267
+#: configuration.php:2797 usermgr.php:267
 msgid "Last Name"
 msgstr "Sobrenome"
 
-#: configuration.php:2796 report_contact.php:451 report_cost.php:435
+#: configuration.php:2801 report_contact.php:451 report_cost.php:435
 #: report_department.php:179 report_vm_by_department.php:223
 msgid "Email"
 msgstr "Email"
 
-#: configuration.php:2800 report_contact.php:451 report_cost.php:435
+#: configuration.php:2805 report_contact.php:451 report_cost.php:435
 #: report_department.php:179 report_vm_by_department.php:223
 msgid "Phone1"
 msgstr "Telefone1"
 
-#: configuration.php:2804 report_contact.php:451 report_cost.php:435
+#: configuration.php:2809 report_contact.php:451 report_cost.php:435
 #: report_department.php:179 report_vm_by_department.php:223
 msgid "Phone2"
 msgstr "Telefone2"
 
-#: configuration.php:2808 container.php:250 datacenter.php:283 usermgr.php:283
+#: configuration.php:2813 container.php:250 datacenter.php:283 usermgr.php:283
 #, fuzzy
 msgid "Country"
 msgstr "Quantidade"
 
-#: configuration.php:2812
+#: configuration.php:2817
 #, fuzzy
 msgid "Username Transformations"
 msgstr "Administração de Usuários"
 
-#: configuration.php:2815
+#: configuration.php:2820
 msgid "Remove Account Prefix"
 msgstr "Remover o prefixo da conta"
 
-#: configuration.php:2819
+#: configuration.php:2824
 msgid "Remove Account Suffix"
 msgstr "Remover o sufixo da conta"
 
-#: configuration.php:2823
+#: configuration.php:2828
 msgid "Group/Scope Mapping"
 msgstr "Group/Scope Mapping"
 
-#: configuration.php:2826
+#: configuration.php:2831
 msgid "SAML Attribute containing Groups"
 msgstr "SAML Attribute containing Groups"
 
-#: configuration.php:2830
+#: configuration.php:2835
 msgid "Site Access"
 msgstr "Acesso ao Site"
 
-#: configuration.php:2834
+#: configuration.php:2839
 msgid "Global Read"
 msgstr "Leitura Global"
 
-#: configuration.php:2838
+#: configuration.php:2843
 msgid "Global Write"
 msgstr "Escrita Global"
 
-#: configuration.php:2842
+#: configuration.php:2847
 msgid "Global Delete"
 msgstr "Exclusão Global"
 
-#: configuration.php:2846
+#: configuration.php:2851
 msgid "Admin Owned Devices"
 msgstr "Administrar Equipamentos Próprios"
 
-#: configuration.php:2850
+#: configuration.php:2855
 msgid "Enter Rack Request"
 msgstr "Criar requisição de racks"
 
-#: configuration.php:2854
+#: configuration.php:2859
 msgid "Complete Rack Request"
 msgstr "Completar Requisição de Racks"
 
-#: configuration.php:2858
+#: configuration.php:2863
 msgid "Contact Admin"
 msgstr "Contato do Administrador"
 
-#: configuration.php:2862
+#: configuration.php:2867
 msgid "Bulk Operations"
 msgstr "Operações em massa"
 
-#: configuration.php:2866
+#: configuration.php:2871
 msgid "Site Admin"
 msgstr "Administrador do Site"
 
-#: configuration.php:2872
+#: configuration.php:2877
 #, fuzzy
 msgid "OIDC Connection Configuration"
 msgstr "Configuração do data center"
 
-#: configuration.php:2875
+#: configuration.php:2880
 #, fuzzy
 msgid "OIDC Authorization Endpoint"
 msgstr "Importador de Rede em massa"
 
-#: configuration.php:2879
+#: configuration.php:2884
 msgid "OIDC Client ID"
 msgstr "OIDC Client ID"
 
-#: configuration.php:2883
+#: configuration.php:2888
 msgid "OIDC Client Secret"
 msgstr "OIDC Client Secret"
 
-#: configuration.php:2887
+#: configuration.php:2892
 #, fuzzy
 msgid "OIDC UserID Attribute"
 msgstr "Atributos Customizados"
 
-#: configuration.php:2891
+#: configuration.php:2896
 msgid "LDAP Authentication and Authorization Configuration"
 msgstr "Configuração de Autorização e Autenticação LDAP"
 
-#: configuration.php:2894
+#: configuration.php:2899
 msgid "LDAP Server URI"
 msgstr "URI do Servidor LDAP"
 
-#: configuration.php:2898
+#: configuration.php:2903
 msgid "Base DN"
 msgstr "DN Base"
 
-#: configuration.php:2902
+#: configuration.php:2907
 msgid "Base Search"
 msgstr "Base de Pesquisa"
 
-#: configuration.php:2903
+#: configuration.php:2908
 msgid "Leave blank for Active Directory"
 msgstr "Leave blank for Active Directory"
 
-#: configuration.php:2906
+#: configuration.php:2911
 msgid "Bind DN"
 msgstr "DN Autenticação"
 
-#: configuration.php:2910
+#: configuration.php:2915
 msgid "User Search"
 msgstr "Busca de Usuário"
 
-#: configuration.php:2914
+#: configuration.php:2919
 msgid "LDAP Session Expiration (Seconds)"
 msgstr "Tempo de Sessão LDAP (Segundos)"
 
-#: configuration.php:2918
+#: configuration.php:2923
 msgid "LDAP Debugging"
 msgstr "LDAP Debugging"
 
-#: configuration.php:2926
+#: configuration.php:2931
 msgid "Emergency Bypass Password"
 msgstr "Emergency Bypass Password"
 
-#: configuration.php:2932
+#: configuration.php:2937
 #, fuzzy
 msgid "SAML Authentication Configuration"
 msgstr "Configuração de Autorização e Autenticação LDAP"
 
-#: configuration.php:2935
+#: configuration.php:2940
 msgid "Base URL"
 msgstr "URL Base"
 
-#: configuration.php:2939
+#: configuration.php:2944
 msgid "Show Success Page"
 msgstr "Exibir Página de Sucesso"
 
-#: configuration.php:2947
+#: configuration.php:2952
 msgid "SAML SP Information and Certificate Generation"
 msgstr "SAML SP Information and Certificate Generation"
 
-#: configuration.php:2951
+#: configuration.php:2956
 msgid "Entity ID"
 msgstr "Entity ID"
 
-#: configuration.php:2955
+#: configuration.php:2960
 msgid "Country (2 Character)"
 msgstr "País (2 Caracteres)"
 
-#: configuration.php:2959
+#: configuration.php:2964
 msgid "State or Province"
 msgstr "Estado"
 
-#: configuration.php:2963
+#: configuration.php:2968
 msgid "Organization"
 msgstr "Empresa"
 
-#: configuration.php:2976
+#: configuration.php:2981
 msgid "Certificate Expiration"
 msgstr "Expiração do Certificado"
 
-#: configuration.php:2980
+#: configuration.php:2985
 msgid "SP Private Key"
 msgstr "SP Private Key"
 
-#: configuration.php:2984
+#: configuration.php:2989
 msgid "SP x509 Certificate"
 msgstr "SP x509 Certificate"
 
-#: configuration.php:2989
+#: configuration.php:2994
 msgid "Generate/Renew Certificate"
 msgstr "Gerar/Renovar Certificado"
 
-#: configuration.php:2994
+#: configuration.php:2999
 #, fuzzy
 msgid "SAML Identity Provider Configuration"
 msgstr "Configuração do data center"
 
-#: configuration.php:2998
+#: configuration.php:3003
 msgid "IdP entityId"
 msgstr "IdP entityId"
 
-#: configuration.php:3002
+#: configuration.php:3007
 msgid "IdP Metadata URL"
 msgstr "IdP Metadata URL"
 
-#: configuration.php:3006
+#: configuration.php:3011
 msgid "SSO URL"
 msgstr "SSO URL"
 
-#: configuration.php:3010
+#: configuration.php:3015
 msgid "SLS URL"
 msgstr "SLS URL"
 
-#: configuration.php:3014
+#: configuration.php:3019
 msgid "IdP x509 Certificate"
 msgstr "IdP x509 Certificate"
 
-#: configuration.php:3019
+#: configuration.php:3024
 msgid "Refresh IdP Metadata"
 msgstr "Refresh IdP Metadata"
 
-#: configuration.php:3062
+#: configuration.php:3067
 #, fuzzy
 msgid "Reserved"
 msgstr "Equipamentos Reservados"
 
-#: configuration.php:3062
+#: configuration.php:3067
 msgid "Disposed"
 msgstr "Disposta"
 
@@ -1899,7 +1904,7 @@ msgstr "Plug #"
 msgid "Power Supply"
 msgstr "Fonte de Energia"
 
-#: conflicts.php:608 devices.php:928 /home/runner/openDCIM/devices.php:942
+#: conflicts.php:608 devices.php:930 /home/runner/openDCIM/devices.php:944
 #: rackrequest.php:454
 msgid "Switch"
 msgstr "Switch"
@@ -1908,7 +1913,7 @@ msgstr "Switch"
 msgid "Switch Port"
 msgstr "Porta do Switch"
 
-#: conflicts.php:608 devices.php:2524 devices.php:2590 devices.php:2649
+#: conflicts.php:608 devices.php:2537 devices.php:2603 devices.php:2662
 msgid "Device Port"
 msgstr "Porta do Equipamento"
 
@@ -1940,7 +1945,7 @@ msgstr "PortaDestino"
 msgid "MediaType"
 msgstr "Tipo de midia"
 
-#: connections_spreadsheet.php:28 devices.php:2586 devices.php:2649
+#: connections_spreadsheet.php:28 devices.php:2599 devices.php:2662
 msgid "Connections"
 msgstr "Conexões"
 
@@ -1948,14 +1953,14 @@ msgstr "Conexões"
 msgid "Device Label"
 msgstr "Etiqueta de equipamento"
 
-#: connections_spreadsheet.php:52 devices.php:1887 rackrequest.php:368
+#: connections_spreadsheet.php:52 devices.php:1894 rackrequest.php:368
 #: report_asset.php:54 report_contact.php:486 report_cost.php:469
 #: report_exception.php:165 report_exception.php:235 search_export.php:154
 #: search_export_storage_room.php:68 sidebar.inc.php:20
 msgid "Serial Number"
 msgstr "Número Serial"
 
-#: connections_spreadsheet.php:54 devices.php:1892 rackrequest.php:376
+#: connections_spreadsheet.php:54 devices.php:1899 rackrequest.php:376
 #: report_asset.php:54 report_contact.php:486 report_cost.php:469
 #: search_export.php:155 search_export_storage_room.php:69 sidebar.inc.php:21
 #: storageroom.php:77
@@ -2006,7 +2011,7 @@ msgstr "Desenho na URL"
 msgid "Parent Container"
 msgstr "Container principal"
 
-#: container.php:273 datacenter.php:318 classes/Cabinet.class.php:390
+#: container.php:273 datacenter.php:318 classes/Cabinet.class.php:392
 msgid "None"
 msgstr "Nenhum"
 
@@ -2208,7 +2213,7 @@ msgstr "Tonelagem mínima de resfriamento (baseado nos Watts Computados)"
 msgid "openDCIM Data Center Information Management"
 msgstr "Gerenciamento de Informações de Data Center do openDCIM"
 
-#: dc_stats.php:201 device_templates.php:927
+#: dc_stats.php:201 device_templates.php:934
 msgid "Export"
 msgstr "Exportar"
 
@@ -2258,12 +2263,12 @@ msgid "Measured Power"
 msgstr "Potência Medida"
 
 #: dc_stats.php:301 report_sensors.php:26 zone_stats.php:290
-#: classes/Device.class.php:2566 classes/Device.class.php:2568
+#: classes/Device.class.php:2568 classes/Device.class.php:2570
 msgid "Temperature"
 msgstr "Temperatura"
 
 #: dc_stats.php:302 report_sensors.php:27 zone_stats.php:291
-#: classes/Device.class.php:2572 classes/Device.class.php:2574
+#: classes/Device.class.php:2574 classes/Device.class.php:2576
 msgid "Humidity"
 msgstr "Umidade"
 
@@ -2355,7 +2360,7 @@ msgstr "Contatos Departamento de Manutenção openDCIM"
 msgid "Group to Administer"
 msgstr "Grupo para Administrar"
 
-#: dept_groups.php:66 devices.php:2320 login_ldap.php:274 people_depts.php:66
+#: dept_groups.php:66 devices.php:2333 login_ldap.php:274 people_depts.php:66
 #: project_members.php:140 supplybin.php:207
 msgid "Submit"
 msgstr "Enviar"
@@ -2404,240 +2409,240 @@ msgstr "Arquivo de modelo importado"
 msgid "View errors"
 msgstr "Visualizar erros"
 
-#: device_templates.php:118
+#: device_templates.php:117
 msgid "Error updating front slots"
 msgstr "Falha de atualização dos Slots"
 
-#: device_templates.php:129
+#: device_templates.php:128
 msgid "Error updating rear slots"
 msgstr "Falha de atualização das costas dos Slots"
 
-#: device_templates.php:144
+#: device_templates.php:143
 msgid "Error updating template ports"
 msgstr "Erro atualizando modelo de portas"
 
-#: device_templates.php:157
+#: device_templates.php:156
 msgid "Error updating template power connections"
 msgstr "Erro atualizando modelo de portas"
 
-#: device_templates.php:179 device_templates.php:194
+#: device_templates.php:178 device_templates.php:193
 msgid "Error updating device template custom values"
 msgstr "Erro atualizando modelo"
 
-#: device_templates.php:212 device_templates.php:239
+#: device_templates.php:211 device_templates.php:238
 msgid "Error updating cdu attributes"
 msgstr "Erro atualizando equipamentos"
 
-#: device_templates.php:257
+#: device_templates.php:256
 msgid "An error has occured, template not created"
 msgstr "Ocorreu um erro, Modelo não foi criado"
 
-#: device_templates.php:261 device_templates.php:277
+#: device_templates.php:260 device_templates.php:276
 msgid "Error updating template"
 msgstr "Erro atualizando modelo"
 
-#: device_templates.php:289
+#: device_templates.php:288
 msgid "Error updating devices"
 msgstr "Erro atualizando equipamentos"
 
-#: device_templates.php:294 device_templates.php:306 paths.php:164
-#: scripts/ajax_tooltip.php:23 classes/Device.class.php:2664
+#: device_templates.php:293 device_templates.php:305 paths.php:164
+#: scripts/ajax_tooltip.php:23 classes/Device.class.php:2666
 msgid "Error"
 msgstr "Erro"
 
-#: device_templates.php:306
+#: device_templates.php:305
 msgid "Exported"
 msgstr "Exportado"
 
-#: device_templates.php:383
+#: device_templates.php:384
 msgid "This value must be different than"
 msgstr "Este valor precisa ser diferente de"
 
-#: device_templates.php:469 device_templates.php:931
+#: device_templates.php:470 device_templates.php:938
 msgid "Import"
 msgstr "Importar"
 
-#: device_templates.php:487
+#: device_templates.php:488
 msgid "Close"
 msgstr "Fechar"
 
-#: device_templates.php:525
+#: device_templates.php:526
 msgid "Custom"
 msgstr "Customizar"
 
-#: device_templates.php:526 devices.php:148
-#: /home/runner/openDCIM/devices.php:152 devices.php:205
+#: device_templates.php:527 devices.php:150
+#: /home/runner/openDCIM/devices.php:154 devices.php:207
 msgid "Invert Port Labels"
 msgstr "Inverte rotulos das portas"
 
-#: device_templates.php:770 devices.php:2050 devices.php:2394
+#: device_templates.php:771 devices.php:2063 devices.php:2407
 #: rackrequest.php:426 search_export.php:152 search_export_storage_room.php:66
 msgid "Height"
 msgstr "Altura"
 
-#: device_templates.php:771
+#: device_templates.php:772
 msgid "0 for a vertical mounting"
 msgstr "0 para montagem vertical"
 
-#: device_templates.php:778 devices.php:2319
+#: device_templates.php:779 devices.php:2332
 msgid "Wattage"
 msgstr "Wattage"
 
-#: device_templates.php:782 devices.php:2104 devices.php:2396
+#: device_templates.php:783 devices.php:2117 devices.php:2409
 #: rackrequest.php:447 report_vendor_model.php:53 search_export.php:157
 #: search_export_storage_room.php:71
 msgid "Device Type"
 msgstr "Tipo de equipamento"
 
-#: device_templates.php:794
+#: device_templates.php:795
 msgid "No. Power Connections"
 msgstr "Conexões de energia"
 
-#: device_templates.php:795 device_templates.php:799
+#: device_templates.php:796 device_templates.php:800
 msgid "Edit Ports"
 msgstr "Editar Portas"
 
-#: device_templates.php:798
+#: device_templates.php:799
 msgid "No. Ports"
 msgstr "Quantidade de portas"
 
-#: device_templates.php:820
+#: device_templates.php:821
 msgid "Front Picture File"
 msgstr "Arquivo de imagem frontal"
 
-#: device_templates.php:824
+#: device_templates.php:825
 msgid "Rear Picture File"
 msgstr "Arquivo de imagem traseira"
 
-#: device_templates.php:828
+#: device_templates.php:829
 msgid "Chassis Slots"
 msgstr "Slots do Chassis"
 
-#: device_templates.php:829 device_templates.php:833
+#: device_templates.php:830 device_templates.php:834
 msgid "Edit Coordinates"
 msgstr "Editar Coordenadas"
 
-#: device_templates.php:832
+#: device_templates.php:833
 msgid "Rear Chassis Slots"
 msgstr "Costa dos Slots do Chassis"
 
-#: device_templates.php:865
+#: device_templates.php:866
 msgid "Default:"
 msgstr "Padrao:"
 
-#: device_templates.php:879
+#: device_templates.php:880
 msgid "Revert to default value from configuration page"
 msgstr "Retornar aos valores do padrão da página"
 
-#: device_templates.php:879
+#: device_templates.php:880
 msgid "Revert"
 msgstr "Reverter"
 
-#: device_templates.php:889
+#: device_templates.php:890
 msgid "Enabled?"
 msgstr "Ativado?"
 
-#: device_templates.php:890
+#: device_templates.php:891
 msgid "Required?"
 msgstr "Obrigatório"
 
-#: device_templates.php:916
+#: device_templates.php:917
 msgid "Number of Devices Using This Template:"
 msgstr "Número de equipamentos usando esse Modelo:"
 
-#: device_templates.php:927
+#: device_templates.php:934
 msgid "Update Template"
 msgstr "Atualizar modelo"
 
-#: device_templates.php:927
+#: device_templates.php:934
 msgid "Clone Template"
 msgstr "Clonar modelo"
 
-#: device_templates.php:927
+#: device_templates.php:934
 msgid "Delete Template"
 msgstr "Apagar Modelo"
 
-#: device_templates.php:927
+#: device_templates.php:934
 msgid "Update Devices"
 msgstr "Atualizar equipamentos"
 
-#: device_templates.php:945 devices.php:2379 devices.php:2649
-#: classes/DeviceTemplate.class.php:589 classes/DeviceTemplate.class.php:593
+#: device_templates.php:952 devices.php:2392 devices.php:2662
+#: classes/DeviceTemplate.class.php:591 classes/DeviceTemplate.class.php:595
 msgid "Front"
 msgstr "Frente"
 
-#: device_templates.php:950 devices.php:445
-#: /home/runner/openDCIM/devices.php:2380 devices.php:2682 misc.inc.php:1149
+#: device_templates.php:957 devices.php:447
+#: /home/runner/openDCIM/devices.php:2393 devices.php:2695 misc.inc.php:1149
 #: report_cabinets.php:180 report_cabinets.php:252 report_cabinets.php:293
-#: rowview.php:92 classes/Device.class.php:2205 classes/Device.class.php:2209
-#: classes/Device.class.php:2310 classes/Device.class.php:2313
-#: classes/DeviceTemplate.class.php:589 classes/DeviceTemplate.class.php:593
+#: rowview.php:92 classes/Device.class.php:2207 classes/Device.class.php:2211
+#: classes/Device.class.php:2312 classes/Device.class.php:2315
+#: classes/DeviceTemplate.class.php:591 classes/DeviceTemplate.class.php:595
 msgid "Rear"
 msgstr "Traseira"
 
-#: device_templates.php:1029
+#: device_templates.php:1036
 msgid "OID for Phase1"
 msgstr "OID da Fase 1"
 
-#: device_templates.php:1033
+#: device_templates.php:1040
 msgid "OID for Phase2"
 msgstr "OID da Fase 2"
 
-#: device_templates.php:1037
+#: device_templates.php:1044
 msgid "OID for Phase3"
 msgstr "OID da Fase 3"
 
-#: device_templates.php:1080
+#: device_templates.php:1087
 msgid "Temperature OID"
 msgstr "OID de temperatura"
 
-#: device_templates.php:1084
+#: device_templates.php:1091
 msgid "Humidity OID"
 msgstr "OID de umidade"
 
-#: device_templates.php:1088
+#: device_templates.php:1095
 msgid "Temperature Multiplier"
 msgstr "Multiplicador de temperatura"
 
-#: device_templates.php:1099
+#: device_templates.php:1106
 msgid "Humidity Multiplier"
 msgstr "Multiplicador de umidade"
 
-#: device_templates.php:1110
+#: device_templates.php:1117
 msgid "Temperature Units"
 msgstr "Unidade de temperatura"
 
-#: device_templates.php:1136
+#: device_templates.php:1143
 msgid "Image file selector"
 msgstr "Selecionador de arquivos de imagem"
 
-#: device_templates.php:1145
+#: device_templates.php:1152
 msgid "Import Template From File"
 msgstr "Importar modelo de arquivo"
 
-#: device_templates.php:1153
+#: device_templates.php:1160
 msgid "Import log"
 msgstr "Registos de importação"
 
-#: devices.php:5
+#: devices.php:7
 msgid "Data Center Device Detail"
 msgstr "Detalhes do equipamento do data center"
 
-#: devices.php:69
+#: devices.php:71
 msgid "Something isn't working correctly"
 msgstr "Alguma coisa terrivelmente errada acabou de acontecer."
 
-#: devices.php:148 /home/runner/openDCIM/devices.php:152 devices.php:205
-#: /home/runner/openDCIM/devices.php:208 report_exception.php:165
+#: devices.php:150 /home/runner/openDCIM/devices.php:154 devices.php:207
+#: /home/runner/openDCIM/devices.php:210 report_exception.php:165
 #: report_exception.php:235
 msgid "From Template"
 msgstr "Do modelo"
 
-#: devices.php:297
+#: devices.php:299
 msgid "ERROR: No ports found"
 msgstr "ERRO: Nenhuma porta encontrada"
 
-#: devices.php:647
+#: devices.php:649
 msgid ""
 "This device is a copy of an existing device.  Remember to set the new "
 "location before saving."
@@ -2645,58 +2650,58 @@ msgstr ""
 "Este equipamento é uma cópia de um equipamento existente. Lembre-se de "
 "definir um novo local antes de salvar."
 
-#: devices.php:795
+#: devices.php:797
 msgid "Device did not copy.  Error."
 msgstr "Equipamento não copiado. Erro."
 
-#: devices.php:925 /home/runner/openDCIM/devices.php:939 rackrequest.php:451
+#: devices.php:927 /home/runner/openDCIM/devices.php:941 rackrequest.php:451
 msgid "Server"
 msgstr "Servidor"
 
-#: devices.php:926 /home/runner/openDCIM/devices.php:940 rackrequest.php:452
+#: devices.php:928 /home/runner/openDCIM/devices.php:942 rackrequest.php:452
 msgid "Appliance"
 msgstr "Aparelho"
 
-#: devices.php:927 /home/runner/openDCIM/devices.php:941 rackrequest.php:453
+#: devices.php:929 /home/runner/openDCIM/devices.php:943 rackrequest.php:453
 msgid "Storage Array"
 msgstr "Ordem do Armazém"
 
-#: devices.php:929 /home/runner/openDCIM/devices.php:943 rackrequest.php:455
+#: devices.php:931 /home/runner/openDCIM/devices.php:945 rackrequest.php:455
 msgid "Chassis"
 msgstr "Chassi"
 
-#: devices.php:930 /home/runner/openDCIM/devices.php:944 rackrequest.php:456
+#: devices.php:932 /home/runner/openDCIM/devices.php:946 rackrequest.php:456
 msgid "Patch Panel"
 msgstr "Painel de Conexões"
 
-#: devices.php:931 /home/runner/openDCIM/devices.php:947
-#: classes/Device.class.php:2626
+#: devices.php:933 /home/runner/openDCIM/devices.php:949
+#: classes/Device.class.php:2628
 msgid "Sensor"
 msgstr "Sensor"
 
-#: devices.php:945 /home/runner/openDCIM/devices.php:2009 rackrequest.php:457
+#: devices.php:947 /home/runner/openDCIM/devices.php:2022 rackrequest.php:457
 msgid "Physical Infrastructure"
 msgstr "Infraestrutura física"
 
-#: devices.php:946 classes/PowerDistribution.class.php:555
+#: devices.php:948 classes/PowerDistribution.class.php:555
 msgid "CDU"
 msgstr "PDU"
 
-#: devices.php:984
+#: devices.php:986
 msgid "openDCIM Device Maintenance"
 msgstr "Manutenção de equipamento OpenDcim"
 
-#: devices.php:991 vmnamecheck.php:43 vmnamecheck.php:81
+#: devices.php:993 vmnamecheck.php:43 vmnamecheck.php:81
 msgid "VM Name"
 msgstr "Nome da VM"
 
-#: devices.php:991 /home/runner/openDCIM/devices.php:1871 devices.php:2529
-#: devices.php:2595 disposition.php:102 report_project_outage_simulator.php:350
+#: devices.php:993 /home/runner/openDCIM/devices.php:1878 devices.php:2542
+#: devices.php:2608 disposition.php:102 report_project_outage_simulator.php:350
 #: report_surplus.php:136 vmnamecheck.php:43 vmnamecheck.php:81
 msgid "Status"
 msgstr "Estado"
 
-#: devices.php:991 report_aging.php:425 report_aging.php:460
+#: devices.php:993 report_aging.php:425 report_aging.php:460
 #: report_diverse_power_exceptions.php:167 report_power_utilization.php:167
 #: report_project_outage_simulator.php:356 report_tags.php:35
 #: report_warranty.php:439 report_warranty.php:472 search_export.php:160
@@ -2705,36 +2710,36 @@ msgstr "Estado"
 msgid "Owner"
 msgstr "Proprietário"
 
-#: devices.php:991 vmnamecheck.php:43 vmnamecheck.php:81
+#: devices.php:993 vmnamecheck.php:43 vmnamecheck.php:81
 msgid "Last Updated"
 msgstr "Última atualização"
 
-#: devices.php:999 /home/runner/openDCIM/devices.php:1007
-#: report_exception.php:158 vmnamecheck.php:53 vmnamecheck.php:91
+#: devices.php:1001 devices.php:1009 report_exception.php:158
+#: vmnamecheck.php:53 vmnamecheck.php:91
 msgid "Unknown"
 msgstr "Desconhecido"
 
-#: devices.php:1077
+#: devices.php:1079
 msgid "Open"
 msgstr "Aberto"
 
-#: devices.php:1166
+#: devices.php:1173
 msgid "Landscape"
 msgstr "Paisagem"
 
-#: devices.php:1176 devices.php:1856
+#: devices.php:1183 devices.php:1863
 msgid "Portrait"
 msgstr "Retrato"
 
-#: devices.php:1221
+#: devices.php:1228
 msgid "Network & Power"
 msgstr "Rede e Energia"
 
-#: devices.php:1608
+#: devices.php:1615
 msgid "Verify Delete Device"
 msgstr "Verificação de exclusão de Equipamento"
 
-#: devices.php:1617
+#: devices.php:1624
 msgid ""
 "If this device has blades installed they will be deleted and there is no "
 "undo. Are you sure?"
@@ -2742,242 +2747,242 @@ msgstr ""
 "Se este equipamento possuir laminas instaladas, elas serão removidas e não "
 "há como desfazer esta ação. Você tem certeza?"
 
-#: devices.php:1771
+#: devices.php:1778
 msgid "This device will be deleted and there is no undo. Are you sure?"
 msgstr ""
 "Este equipamento será removido e não há como desfazer esta ação. Você tem "
 "certeza?"
 
-#: devices.php:1864
+#: devices.php:1871
 msgid "Asset Tracking"
 msgstr "Rastreamento de Ativos"
 
-#: devices.php:1867
+#: devices.php:1874
 msgid "Device ID"
 msgstr "ID do equipamento"
 
-#: devices.php:1889 devices.php:1894
+#: devices.php:1896 devices.php:1901
 msgid "Scan Barcode"
 msgstr "Ler código de barras"
 
-#: devices.php:1897 search_export.php:156 search_export_storage_room.php:70
+#: devices.php:1904 search_export.php:156 search_export_storage_room.php:70
 msgid "Primary IP / Host Name"
 msgstr "Endereço IP principal / Nome de Host"
 
-#: devices.php:1911
+#: devices.php:1918
 msgid "Warranty Company"
 msgstr "Companhia da Garantia"
 
-#: devices.php:1915 search_export.php:162 search_export_storage_room.php:76
+#: devices.php:1922 search_export.php:162 search_export_storage_room.php:76
 msgid "Warranty Expiration"
 msgstr "Data de expiração da garantia"
 
-#: devices.php:1919
+#: devices.php:1926
 msgid "Last Audit Completed"
 msgstr "Última auditoria completada"
 
-#: devices.php:1923 rackrequest.php:390
+#: devices.php:1930 rackrequest.php:390
 msgid "Departmental Owner"
 msgstr "Departamento Proprietário"
 
-#: devices.php:1926 devices.php:1972 rackrequest.php:393 search_export.php:62
+#: devices.php:1933 devices.php:1979 rackrequest.php:393 search_export.php:62
 msgid "Unassigned"
 msgstr "Não assinalado"
 
-#: devices.php:1934
+#: devices.php:1941
 msgid "Show Contacts"
 msgstr "Mostrar contatos"
 
-#: devices.php:1940
+#: devices.php:1947
 msgid "Escalation Information"
 msgstr "Informação de escala"
 
-#: devices.php:1943
+#: devices.php:1950
 msgid "Time Period"
 msgstr "Período de tempo"
 
-#: devices.php:1945 devices.php:1957 devices.php:2106
+#: devices.php:1952 devices.php:1964 devices.php:2119
 msgid "Select..."
 msgstr "Selecionar..."
 
-#: devices.php:1955 escalations.php:80
+#: devices.php:1962 escalations.php:80
 msgid "Details"
 msgstr "Detalhes"
 
-#: devices.php:1984
+#: devices.php:1991
 msgid "Contact Lookup"
 msgstr "Consultar contato"
 
-#: devices.php:1996
+#: devices.php:2003
 msgid "Custom Attributes"
 msgstr "Atributos Customizados"
 
-#: devices.php:2020
+#: devices.php:2033
 msgid "Parent Device"
 msgstr "Equipamento principal"
 
-#: devices.php:2032 rackrequest.php:406
+#: devices.php:2045 rackrequest.php:406
 msgid "Device Class"
 msgstr "Classe do Equipamento"
 
-#: devices.php:2034
+#: devices.php:2047
 msgid "Select a template..."
 msgstr "Selecionar um modelo..."
 
-#: devices.php:2050
+#: devices.php:2063
 msgid "Number of slots"
 msgstr "Número de Slots"
 
-#: devices.php:2062 search_export.php:165
+#: devices.php:2075 search_export.php:165
 msgid "Half Depth"
 msgstr "Meia profundidade"
 
-#: devices.php:2067 search_export.php:166
+#: devices.php:2080 search_export.php:166
 msgid "Back Side"
 msgstr "Lado de trás"
 
-#: devices.php:2071
+#: devices.php:2084
 msgid "Number of Data Ports"
 msgstr "Quantidade de portas de dados"
 
-#: devices.php:2075
+#: devices.php:2088
 msgid "Nominal Draw (Watts)"
 msgstr "Consumo nominal (Watts)"
 
-#: devices.php:2086 devices.php:2517
+#: devices.php:2099 devices.php:2530
 msgid "Power Connections"
 msgstr "Conexões de energia"
 
-#: devices.php:2094
+#: devices.php:2107
 msgid "Chassis Total Draw"
 msgstr "Consumo total do chassi"
 
-#: devices.php:2098
+#: devices.php:2111
 msgid "Chassis Total Weight"
 msgstr "Peso total do chassi"
 
-#: devices.php:2120
+#: devices.php:2133
 msgid "Sensor Readings"
 msgstr "Sensor Readings"
 
-#: devices.php:2127
+#: devices.php:2140
 msgid "Device Images"
 msgstr "Imagens dos equipamentos"
 
-#: devices.php:2140
+#: devices.php:2153
 msgid "ProxMox Configuration"
 msgstr "Configuração ProxMox"
 
-#: devices.php:2143
+#: devices.php:2156
 msgid "API Username"
 msgstr "Nome do usuário da API"
 
-#: devices.php:2147
+#: devices.php:2160
 msgid "API Password"
 msgstr "Senha da API"
 
-#: devices.php:2151
+#: devices.php:2164
 msgid "API Port"
 msgstr "Porta da API"
 
-#: devices.php:2155
+#: devices.php:2168
 msgid "ProxMox Realm"
 msgstr "ProxMox Realm"
 
-#: devices.php:2161
+#: devices.php:2174
 msgid "SNMP Configuration"
 msgstr "Configuração SNMP"
 
-#: devices.php:2167 devices.php:2184 devices.php:2197 devices.php:2214
+#: devices.php:2180 devices.php:2197 devices.php:2210 devices.php:2227
 msgid "Configuration Default"
 msgstr "Configuração Padrão"
 
-#: devices.php:2177
+#: devices.php:2190
 msgid "SNMP Read Only Community"
 msgstr "Comunidade somente de leitura do SNMP"
 
-#: devices.php:2178
+#: devices.php:2191
 msgid "Test SNMP"
 msgstr "Testar o SNMP"
 
-#: devices.php:2231
+#: devices.php:2244
 msgid "Consecutive SNMP Failures"
 msgstr "Falhas consecutivas de SNMP"
 
-#: devices.php:2235
+#: devices.php:2248
 msgid "Polling is disabled after three consecutive failures."
 msgstr "O \"polling\" está desabilitado depois de três tentativas consecutivas"
 
-#: devices.php:2238
+#: devices.php:2251
 msgid "Power Specifications"
 msgstr "Especificações de Potência"
 
-#: devices.php:2241
+#: devices.php:2254
 msgid "Source Panel"
 msgstr "Painel de alimentação"
 
-#: devices.php:2244 devices.php:2340
+#: devices.php:2257 devices.php:2353
 msgid "Select Panel"
 msgstr "Selecionar Painel"
 
-#: devices.php:2257
+#: devices.php:2270
 #, fuzzy
 msgid "Goto Panel"
 msgstr "Painel de Conexões"
 
-#: devices.php:2262
+#: devices.php:2275
 msgid "Voltages:"
 msgstr "Tensões:"
 
-#: devices.php:2276
+#: devices.php:2289
 msgid "Breaker Size (# of Poles)"
 msgstr "Capacidade do Disjuntor (Número de Polos)"
 
-#: devices.php:2290
+#: devices.php:2303
 msgid "Panel Pole Number"
 msgstr "Número do Polo no Painel"
 
-#: devices.php:2297
+#: devices.php:2310
 msgid "All Breaker Poles"
 msgstr "Todos os polos dos Disjuntores"
 
-#: devices.php:2303
+#: devices.php:2316
 msgid "Input Amperage"
 msgstr "Corrente de entrada"
 
-#: devices.php:2311
+#: devices.php:2324
 msgid "Uptime"
 msgstr "Tempo ativo"
 
-#: devices.php:2315
+#: devices.php:2328
 msgid "Firmware Version"
 msgstr "Versão do firmware"
 
-#: devices.php:2320
+#: devices.php:2333
 msgid "Manual Entry"
 msgstr "Entrada Manual"
 
-#: devices.php:2323
+#: devices.php:2336
 msgid "Last Update"
 msgstr "Última atualização"
 
-#: devices.php:2333
+#: devices.php:2346
 msgid "Fail Safe Switch?"
 msgstr "Comutação Segura Falha?"
 
-#: devices.php:2337
+#: devices.php:2350
 msgid "Source Panel (Secondary Source)"
 msgstr "Painel de alimentação (Segunda alimentação)"
 
-#: devices.php:2352
+#: devices.php:2365
 msgid "Panel Pole Number (Secondary Source)"
 msgstr "Número do Polo no Painel (Segunda alimentação)"
 
-#: devices.php:2361
+#: devices.php:2374
 msgid "Switch SNMP"
 msgstr "comutar SNMP"
 
-#: devices.php:2362
+#: devices.php:2375
 msgid ""
 "Use these buttons to set the first port for the switch, check the status of "
 "the ports again, or attempt to load the Port Name Labels from the switch "
@@ -2987,27 +2992,27 @@ msgstr ""
 "estado das portas novamente, ou tentar recuperar a descrição das portas do "
 "switch."
 
-#: devices.php:2362
+#: devices.php:2375
 msgid "Set First Port"
 msgstr "Defina a primeira porta"
 
-#: devices.php:2362 devices.php:2366
+#: devices.php:2375 devices.php:2379
 msgid "Refresh Status"
 msgstr "Atualizar estado"
 
-#: devices.php:2362 devices.php:2366
+#: devices.php:2375 devices.php:2379
 msgid "Refresh Port Names"
 msgstr "Atualizar nomes de portas"
 
-#: devices.php:2362 devices.php:2366
+#: devices.php:2375 devices.php:2379
 msgid "Refresh Port Notes"
 msgstr "Atualizar notas de portas"
 
-#: devices.php:2365
+#: devices.php:2378
 msgid "CDU SNMP"
 msgstr "CDU SNMP"
 
-#: devices.php:2366
+#: devices.php:2379
 msgid ""
 "Use these buttons to set the first power outlet for the CDU, check the "
 "status of the oultets again, or attempt to load the Outlet Name Labels from "
@@ -3017,30 +3022,30 @@ msgstr ""
 "status of the oultets again, or attempt to load the Outlet Name Labels from "
 "the CDU device."
 
-#: devices.php:2366
+#: devices.php:2379
 msgid "Set First Outlet"
 msgstr "Set First Outlet"
 
-#: devices.php:2375
+#: devices.php:2388
 msgid "Chassis Contents"
 msgstr "Conteúdo do chassi"
 
-#: devices.php:2383
+#: devices.php:2396
 msgid "Number of Slots in Chassis:"
 msgstr "Número de Slots no Chassis"
 
-#: devices.php:2393
+#: devices.php:2406
 msgid "Slot #"
 msgstr "Slot #"
 
-#: devices.php:2395 report_contact.php:486 report_cost.php:469
+#: devices.php:2408 report_contact.php:486 report_cost.php:469
 #: report_diverse_power_exceptions.php:167 report_exception.php:165
 #: report_exception.php:235 report_power_distribution.php:202
 #: report_power_utilization.php:167
 msgid "Device Name"
 msgstr "Nome do equipamento"
 
-#: devices.php:2418
+#: devices.php:2431
 msgid ""
 "You must first define how many slots are in the chassis before you can add "
 "devices."
@@ -3048,93 +3053,93 @@ msgstr ""
 "Você primeiro deve definir quantos slots o chassi possui antes de adicionar "
 "equipamentos."
 
-#: devices.php:2429
+#: devices.php:2442
 msgid "Hypervisor Server Information"
 msgstr "Informações do servidor Hypervisor"
 
-#: devices.php:2435 search_export.php:167
+#: devices.php:2448 search_export.php:167
 msgid "Hypervisor"
 msgstr "Hypervisor"
 
-#: devices.php:2461
+#: devices.php:2474
 msgid "Limit device type selection to"
 msgstr "Limite o tipo do equipamento selecionado para"
 
-#: devices.php:2475
+#: devices.php:2488
 msgid "Limit device selection to"
 msgstr "Limite o equipamento selecionado para"
 
-#: devices.php:2490
+#: devices.php:2503
 msgid "Operational Log"
 msgstr "Registos de operação"
 
-#: devices.php:2522 devices.php:2588
+#: devices.php:2535 devices.php:2601
 msgid "Port Name"
 msgstr "Nome da porta"
 
-#: devices.php:2523 devices.php:2589 pathmaker.php:465 report_cabinets.php:188
+#: devices.php:2536 devices.php:2602 pathmaker.php:465 report_cabinets.php:188
 #: report_sensors.php:25 storageroom.php:76
 msgid "Device"
 msgstr "Equipamento"
 
-#: devices.php:2527
+#: devices.php:2540
 #, fuzzy
 msgid "Phase"
 msgstr "Nome do painel"
 
-#: devices.php:2530 report_power_distribution.php:186
+#: devices.php:2543 report_power_distribution.php:186
 #: report_power_distribution.php:202
 msgid "Panel"
 msgstr "Painel"
 
-#: devices.php:2591
+#: devices.php:2604
 #, fuzzy
 msgid "Connector"
 msgstr "Conexões"
 
-#: devices.php:2592
+#: devices.php:2605
 #, fuzzy
 msgid "Protocol"
 msgstr "Nome da porta"
 
-#: devices.php:2593
+#: devices.php:2606
 #, fuzzy
 msgid "Rate"
 msgstr "Data center"
 
-#: devices.php:2597
+#: devices.php:2610
 msgid "Color Code"
 msgstr "Código de cores"
 
-#: devices.php:2649
+#: devices.php:2662
 msgid "Patch Port"
 msgstr "Porta de conexão"
 
-#: devices.php:2649
+#: devices.php:2662
 msgid "Back"
 msgstr "Voltar"
 
-#: devices.php:2707 classes/Device.class.php:524
+#: devices.php:2720 classes/Device.class.php:526
 msgid "Copy"
 msgstr "Copiar"
 
-#: devices.php:2718 workorder.php:193
+#: devices.php:2731 workorder.php:193
 msgid "Export Connections"
 msgstr "Exportar conexões"
 
-#: devices.php:2731
+#: devices.php:2744
 msgid "Return to Parent Device"
 msgstr "Retornar para Equipamento principal"
 
-#: devices.php:2737
+#: devices.php:2750
 msgid "Return to Storage Room"
 msgstr "Retornar para o armazém"
 
-#: devices.php:2739
+#: devices.php:2752
 msgid "Return to General Storage Room"
 msgstr "Retornar para o armazém geral"
 
-#: devices.php:2744
+#: devices.php:2757
 msgid "Do you certify that you have completed an audit of this device?"
 msgstr "Você certifica que completou uma auditoria neste equipamento?"
 
@@ -6049,50 +6054,50 @@ msgstr "Potência Medida"
 msgid "Row "
 msgstr "Row "
 
-#: classes/Device.class.php:2566 classes/Device.class.php:2572
+#: classes/Device.class.php:2568 classes/Device.class.php:2574
 msgid "Critical"
 msgstr "Critical"
 
-#: classes/Device.class.php:2568 classes/Device.class.php:2574
+#: classes/Device.class.php:2570 classes/Device.class.php:2576
 msgid "Warning"
 msgstr "Warning"
 
-#: classes/Device.class.php:2595
+#: classes/Device.class.php:2597
 msgid "Data Center Sensor Alerts Report"
 msgstr "Data Center Sensor Alerts Report"
 
-#: classes/Device.class.php:2601 classes/PowerDistribution.class.php:530
+#: classes/Device.class.php:2603 classes/PowerDistribution.class.php:530
 msgid "MailFrom"
 msgstr "Remetente"
 
-#: classes/Device.class.php:2608 classes/PowerDistribution.class.php:537
+#: classes/Device.class.php:2610 classes/PowerDistribution.class.php:537
 msgid "Facility Manager email address"
 msgstr "Email do Gerente do Prédio"
 
-#: classes/Device.class.php:2624
+#: classes/Device.class.php:2626
 msgid "Data Center Sensor Alerts"
 msgstr "Data Center Sensor Alerts"
 
-#: classes/Device.class.php:2626 classes/PowerDistribution.class.php:555
+#: classes/Device.class.php:2628 classes/PowerDistribution.class.php:555
 msgid "Value"
 msgstr "Value"
 
-#: classes/Device.class.php:2626 classes/PowerDistribution.class.php:555
+#: classes/Device.class.php:2628 classes/PowerDistribution.class.php:555
 msgid "Alert Level"
 msgstr "Alert Level"
 
-#: classes/DeviceTemplate.class.php:530 classes/DeviceTemplate.class.php:559
-#: classes/DeviceTemplate.class.php:570
+#: classes/DeviceTemplate.class.php:532 classes/DeviceTemplate.class.php:561
+#: classes/DeviceTemplate.class.php:572
 #, fuzzy
 msgid "Import Error"
 msgstr "Registos de importação"
 
-#: classes/DeviceTemplate.class.php:531
+#: classes/DeviceTemplate.class.php:533
 #, fuzzy
 msgid "Template file is not valid"
 msgstr "Arquivo de modelo importado"
 
-#: classes/DeviceTemplate.class.php:571
+#: classes/DeviceTemplate.class.php:573
 msgid ""
 "An error has occurred creating the template.<br>Possibly there is already a "
 "template of the same manufacturer and model"
@@ -6100,74 +6105,74 @@ msgstr ""
 "An error has occurred creating the template.<br>Possibly there is already a "
 "template of the same manufacturer and model"
 
-#: classes/DeviceTemplate.class.php:588 classes/DeviceTemplate.class.php:592
-#: classes/DeviceTemplate.class.php:616 classes/DeviceTemplate.class.php:634
-#: classes/DeviceTemplate.class.php:645 classes/DeviceTemplate.class.php:649
-#: classes/DeviceTemplate.class.php:662 classes/DeviceTemplate.class.php:666
-#: classes/DeviceTemplate.class.php:672 classes/DeviceTemplate.class.php:676
+#: classes/DeviceTemplate.class.php:590 classes/DeviceTemplate.class.php:594
+#: classes/DeviceTemplate.class.php:618 classes/DeviceTemplate.class.php:636
+#: classes/DeviceTemplate.class.php:647 classes/DeviceTemplate.class.php:651
+#: classes/DeviceTemplate.class.php:664 classes/DeviceTemplate.class.php:668
+#: classes/DeviceTemplate.class.php:674 classes/DeviceTemplate.class.php:678
 #, fuzzy
 msgid "Import Warning"
 msgstr "Alerta de Energia"
 
-#: classes/DeviceTemplate.class.php:589
+#: classes/DeviceTemplate.class.php:591
 #, fuzzy, php-format
 msgid "An error has occurred creating the slot %s"
 msgstr "Ocorreu um erro, Modelo não foi criado"
 
-#: classes/DeviceTemplate.class.php:593
+#: classes/DeviceTemplate.class.php:595
 #, php-format
 msgid "Ignored slot %s"
 msgstr "Ignored slot %s"
 
-#: classes/DeviceTemplate.class.php:617
+#: classes/DeviceTemplate.class.php:619
 #, fuzzy, php-format
 msgid "An error has occurred creating the color code %s"
 msgstr "Ocorreu um erro, Modelo não foi criado"
 
-#: classes/DeviceTemplate.class.php:635
+#: classes/DeviceTemplate.class.php:637
 #, fuzzy, php-format
 msgid "An error has occurred creating the media type %s"
 msgstr "Ocorreu um erro, Modelo não foi criado"
 
-#: classes/DeviceTemplate.class.php:646 classes/DeviceTemplate.class.php:663
+#: classes/DeviceTemplate.class.php:648 classes/DeviceTemplate.class.php:665
 #, fuzzy, php-format
 msgid "An error has occurred creating the port %s"
 msgstr "Ocorreu um erro, Modelo não foi criado"
 
-#: classes/DeviceTemplate.class.php:650 classes/DeviceTemplate.class.php:667
+#: classes/DeviceTemplate.class.php:652 classes/DeviceTemplate.class.php:669
 #, fuzzy, php-format
 msgid "Ignored port %s"
 msgstr "Relatórios de inventário"
 
-#: classes/DeviceTemplate.class.php:673
+#: classes/DeviceTemplate.class.php:675
 msgid "Front image could not be saved"
 msgstr ""
 
-#: classes/DeviceTemplate.class.php:677
+#: classes/DeviceTemplate.class.php:679
 msgid "Rear image could not be saved"
 msgstr ""
 
-#: classes/DeviceTemplate.class.php:763
+#: classes/DeviceTemplate.class.php:765
 msgid "Invalid image data in template file"
 msgstr ""
 
-#: classes/DeviceTemplate.class.php:767
+#: classes/DeviceTemplate.class.php:769
 msgid "Invalid or oversized image in template file"
 msgstr ""
 
-#: classes/DeviceTemplate.class.php:777
+#: classes/DeviceTemplate.class.php:779
 msgid "Unsupported image type in template file"
 msgstr ""
 
-#: classes/DeviceTemplate.class.php:782
+#: classes/DeviceTemplate.class.php:784
 msgid "SVG images cannot be imported"
 msgstr ""
 
-#: classes/DeviceTemplate.class.php:789
+#: classes/DeviceTemplate.class.php:791
 msgid "SVG image could not be validated"
 msgstr ""
 
-#: classes/DeviceTemplate.class.php:794
+#: classes/DeviceTemplate.class.php:796
 msgid "Image content does not match its declared type"
 msgstr ""
 
