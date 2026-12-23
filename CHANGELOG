@@ -6,6 +6,10 @@ GitHub, at http://github.com/opendcim/openDCIM/issues, where you can also downlo
 the latest development version.  However, it is not advised to pull from GitHub unless you
 are simply testing, as some functionality can break between releases.
 
+Changes in 26.03
+----------------
+* Several security fixes
+
 Changes in 26.02
 ----------------
 * Change notes storage from html to markdown
