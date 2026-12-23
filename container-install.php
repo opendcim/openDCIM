@@ -254,6 +254,13 @@ function upgrade(){
 
         $config->rebuild();
     }
+	if($version=="26.01"){
+		error_log("Applying database update from 26.01 to 26.02");
+		$results[]=applyupdate("db-26.01.to-26.02.sql");
+
+		$config->rebuild();
+	}
+
 }
 
 	if($upgrade==true){ //If we're doing an upgrade don't call the rest of the installer.
