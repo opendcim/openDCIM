@@ -67,7 +67,7 @@ class LogActions {
 		$log->ChildID=$dbRow["ChildID"];
 		$log->Property=$dbRow["Property"];
 		$log->Action=$dbRow["Action"];
-		if (strpos($log->Property, "assword") || strpos($log->Property, "ommunity")) {
+		if (strpos($log->Property, "assword") || strpos($log->Property, "ommunity") || $log->Property == "APIKey") {
 			$log->OldVal=str_repeat("*", strlen($dbRow["OldVal"]));
 			$log->NewVal=str_repeat("*", strlen($dbRow["NewVal"]));
 		}else{
